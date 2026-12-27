@@ -375,7 +375,7 @@ struct PlayerScreen: View {
     @State private var sourceName = ""
     @State private var sourceURL = ""
     @State private var toast = ""
-    @State private var landscapeLocked: Bool? = nil
+    @State private var landscapeLocked: UIInterfaceOrientationMask? = nil
 
     private var current: TVChannel? {
         guard store.flat.indices.contains(currentIndex) else { return nil }
