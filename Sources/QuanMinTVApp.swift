@@ -1,4 +1,10 @@
 import SwiftUI
+
+#if swift(>=6.0)
+extension String: @retroactive Error {}
+#else
+extension String: Error {}
+#endif
 import AVFoundation
 import UIKit
 
