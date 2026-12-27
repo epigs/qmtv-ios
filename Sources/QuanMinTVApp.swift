@@ -698,3 +698,19 @@ struct PlayerScreen: View {
         exit(0)
     }
 }
+
+// MARK: - App 入口
+
+@main
+struct QuanMinTVApp: App {
+    @UIApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
+
+    var body: some Scene {
+        WindowGroup {
+            PlayerScreen()
+                .statusBar(hidden: true)
+                .preferredColorScheme(.dark)
+                .ignoresSafeArea()
+        }
+    }
+}
