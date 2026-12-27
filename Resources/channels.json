@@ -1,0 +1,7744 @@
+{
+ "version": 1,
+ "updated": "2026-12-27",
+ "groups": [
+  {
+   "id": "cctv",
+   "name": "央视频道",
+   "channels": [
+    {
+     "n": "CCTV-1 综合",
+     "u": [
+      "http://107.150.60.122/live/cctv1hd.m3u8",
+      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd",
+      "https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-1.png",
+     "num": 1,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-2 财经",
+     "u": [
+      "http://107.150.60.122/live/cctv2hd.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-2.png",
+     "num": 2,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-3 综艺",
+     "u": [
+      "http://107.150.60.122/live/cctv3hd.m3u8",
+      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-3.png",
+     "num": 3,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-4 中文国际",
+     "u": [
+      "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-4.png",
+     "num": 4,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-5 体育",
+     "u": [
+      "http://107.150.60.122/live/cctv5hd.m3u8",
+      "http://38.75.136.137:98/gslb/dsdqpub/cctv5p.m3u8?auth=testpub",
+      "http://173.208.212.130:8181/720p/cctv5.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-5.png",
+     "num": 5,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-5+ 体育赛事",
+     "u": [
+      "http://120.76.248.139/live/bfgd/4200000246.m3u8",
+      "http://223.78.65.165:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
+      "http://38.75.136.137:98/gslb/dsdqbv/cctv5p.m3u8?auth=test20251009",
+      "http://107.150.60.122/live/cctv5hd.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-5+.png",
+     "num": 6,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-6 电影",
+     "u": [
+      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 7,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-7 国防军事",
+     "u": [
+      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd",
+      "http://107.150.60.122/live/cctv7hd.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://i.imgur.com/CKcPMQC.png",
+     "num": 8,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-8 电视剧",
+     "u": [
+      "http://107.150.60.122/live/cctv8hd.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-8.png",
+     "num": 9,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-8K 超高清",
+     "u": [
+      "http://192.151.150.154/live/cctv8k.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 10,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-9 纪录",
+     "u": [
+      "http://192.151.150.154/live/cctv9hd.m3u8",
+      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd",
+      "http://107.150.60.122/live/cctv9hd.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-9.png",
+     "num": 11,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-10 科教",
+     "u": [
+      "https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-10.png",
+     "num": 12,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-11 戏曲",
+     "u": [
+      "http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-11.png",
+     "num": 13,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-12 社会与法",
+     "u": [
+      "http://107.150.60.122/live/cctv12hd.m3u8",
+      "http://38.75.136.137:98/gslb/dsdqpub/cctv12hd.m3u8?auth=testpub",
+      "http://38.75.136.137:98/gslb/dsdqbv/cctv12hd.m3u8?auth=test20251009"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-12.png",
+     "num": 14,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-13 新闻",
+     "u": [
+      "http://120.76.248.139/live/bfgd/4200000067.m3u8",
+      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv13hd",
+      "http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-13.png",
+     "num": 15,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-14 少儿",
+     "u": [
+      "http://38.75.136.137:98/gslb/dsdqbv/cctv14hd.m3u8?auth=test20251009",
+      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-14.png",
+     "num": 16,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-15 音乐",
+     "u": [
+      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd",
+      "http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test20251009"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-15.png",
+     "num": 17,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-16 奥林匹克",
+     "u": [
+      "http://38.75.136.137:98/gslb/dsdqpub/cctv16hd.m3u8?auth=testpub",
+      "http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009",
+      "http://gmxw.7766.org:808/hls/169/index.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-16.png",
+     "num": 18,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-17 农业农村",
+     "u": [
+      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd",
+      "http://38.75.136.137:98/gslb/dsdqbv/cctv17hd.m3u8?auth=test20251009"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-17.png",
+     "num": 19,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-台球",
+     "u": [
+      "http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/WK3keM9.png",
+     "num": 20,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-文化精品",
+     "u": [
+      "http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/Paig8gG.png",
+     "num": 21,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-高尔夫网球",
+     "u": [
+      "http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/iqJJTmH.png",
+     "num": 22,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-卫生健康",
+     "u": [
+      "http://38.75.136.137:98/gslb/dsdqpub/wsjk.m3u8?auth=testpub"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/AzpRtCz.png",
+     "num": 23,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-怀旧剧场",
+     "u": [
+      "http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/TVs9PBc.png",
+     "num": 24,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-风云足球",
+     "u": [
+      "http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/Fy6HkX0.png",
+     "num": 25,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-风云音乐",
+     "u": [
+      "http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/IiiRmrf.png",
+     "num": 26,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-风云剧场",
+     "u": [
+      "http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/rEttkKm.png",
+     "num": 27,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-第一剧场",
+     "u": [
+      "http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/eFxD3hq.png",
+     "num": 28,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-兵器科技",
+     "u": [
+      "http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/QlF96eS.png",
+     "num": 29,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-女性时尚",
+     "u": [
+      "http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/FVbP0aP.png",
+     "num": 30,
+     "gi": 0
+    },
+    {
+     "n": "CCTV-世界地理",
+     "u": [
+      "http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/V2ncOXi.png",
+     "num": 31,
+     "gi": 0
+    },
+    {
+     "n": "CCTV+ 2",
+     "u": [
+      "https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/qSg862A.png",
+     "num": 32,
+     "gi": 0
+    },
+    {
+     "n": "CGTN 英语",
+     "u": [
+      "https://0472.org/hls/cgtn.m3u8",
+      "https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8",
+      "https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/CGTN.png",
+     "num": 33,
+     "gi": 0
+    },
+    {
+     "n": "CGTN 法语",
+     "u": [
+      "http://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/CGTN法语.png",
+     "num": 34,
+     "gi": 0
+    },
+    {
+     "n": "CGTN 西语",
+     "u": [
+      "https://0472.org/hls/cgtnx.m3u8",
+      "http://45.186.106.147:8880/play/a06f/index.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/CGTN西语.png",
+     "num": 35,
+     "gi": 0
+    },
+    {
+     "n": "CGTN 阿语",
+     "u": [
+      "https://0472.org/hls/cgtna.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/CGTN阿语.png",
+     "num": 36,
+     "gi": 0
+    },
+    {
+     "n": "CGTN 纪录",
+     "u": [
+      "https://0472.org/hls/cgtnd.m3u8",
+      "https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8",
+      "https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/CGTN纪录.png",
+     "num": 37,
+     "gi": 0
+    }
+   ]
+  },
+  {
+   "id": "sat",
+   "name": "卫视频道",
+   "channels": [
+    {
+     "n": "北京卫视",
+     "u": [
+      "http://120.76.248.139/live/bfgd/4200000083.m3u8",
+      "http://107.150.60.122/live/bjwshd.m3u8",
+      "http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/北京卫视.png",
+     "num": 38,
+     "gi": 1
+    },
+    {
+     "n": "天津卫视",
+     "u": [
+      "http://107.150.60.122/live/tjwshd.m3u8",
+      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjwshd"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/天津卫视.png",
+     "num": 39,
+     "gi": 1
+    },
+    {
+     "n": "河北卫视",
+     "u": [
+      "https://event.pull.hebtv.com/live/live101.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/河北卫视.png",
+     "num": 40,
+     "gi": 1
+    },
+    {
+     "n": "山西卫视",
+     "u": [
+      "http://119.39.9.8:9901/tsfile/live/0118_1.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/山西卫视.png",
+     "num": 41,
+     "gi": 1
+    },
+    {
+     "n": "内蒙古卫视",
+     "u": [
+      "http://107.150.60.122/live/nmgws.m3u8",
+      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws",
+      "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/内蒙古卫视.png",
+     "num": 42,
+     "gi": 1
+    },
+    {
+     "n": "辽宁卫视",
+     "u": [
+      "http://198.204.228.26/live/lnwshd.m3u8",
+      "http://38.75.136.137:98/gslb/dsdqpub/lnwshd.m3u8?auth=testpub",
+      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=lnwshd"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/辽宁卫视.png",
+     "num": 43,
+     "gi": 1
+    },
+    {
+     "n": "吉林卫视",
+     "u": [
+      "http://107.150.60.122/live/jlwshd.m3u8",
+      "http://38.75.136.137:98/gslb/dsdqpub/jlwshd.m3u8?auth=testpub",
+      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlwshd"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/吉林卫视.png",
+     "num": 44,
+     "gi": 1
+    },
+    {
+     "n": "黑龙江卫视",
+     "u": [
+      "https://idclive.hljtv.com:4430/live/hljws_own.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/黑龙江卫视.png",
+     "num": 45,
+     "gi": 1
+    },
+    {
+     "n": "东方卫视",
+     "u": [
+      "http://107.150.60.122/live/dfwshd.m3u8",
+      "http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009",
+      "http://38.75.136.137:98/gslb/dsdqpub/dfwshd.m3u8?auth=testpub"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/东方卫视.png",
+     "num": 46,
+     "gi": 1
+    },
+    {
+     "n": "江苏卫视",
+     "u": [
+      "http://38.75.136.137:98/gslb/dsdqpub/jswshd.m3u8?auth=testpub",
+      "http://107.150.60.122/live/jswshd.m3u8",
+      "http://38.75.136.137:98/gslb/dsdqbv/jswshd.m3u8?auth=test20251009"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/江苏卫视.png",
+     "num": 47,
+     "gi": 1
+    },
+    {
+     "n": "浙江卫视",
+     "u": [
+      "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
+      "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
+      "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/浙江卫视.png",
+     "num": 48,
+     "gi": 1
+    },
+    {
+     "n": "安徽卫视",
+     "u": [
+      "http://gmxw.7766.org:808/hls/40/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/安徽卫视.png",
+     "num": 49,
+     "gi": 1
+    },
+    {
+     "n": "东南卫视",
+     "u": [
+      "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/东南卫视.png",
+     "num": 50,
+     "gi": 1
+    },
+    {
+     "n": "江西卫视",
+     "u": [
+      "http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/江西卫视.png",
+     "num": 51,
+     "gi": 1
+    },
+    {
+     "n": "山东卫视",
+     "u": [
+      "http://120.76.248.139/live/bfgd/4200000099.m3u8",
+      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sdwshd"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/山东卫视.png",
+     "num": 52,
+     "gi": 1
+    },
+    {
+     "n": "河南卫视",
+     "u": [
+      "http://38.75.136.137:98/gslb/dsdqpub/hawshd.m3u8?auth=testpub",
+      "http://107.150.60.122/live/hawshd.m3u8",
+      "http://173.208.212.130:8181/720p/haws.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/河南卫视.png",
+     "num": 53,
+     "gi": 1
+    },
+    {
+     "n": "湖北卫视",
+     "u": [
+      "http://120.76.248.139/live/bfgd/4200000102.m3u8",
+      "http://107.150.60.122/live/hbwshd.m3u8",
+      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbwshd"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/湖北卫视.png",
+     "num": 54,
+     "gi": 1
+    },
+    {
+     "n": "湖南卫视",
+     "u": [
+      "http://107.150.60.122/live/hnwshd.m3u8",
+      "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8",
+      "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/湖南卫视.png",
+     "num": 55,
+     "gi": 1
+    },
+    {
+     "n": "广东卫视",
+     "u": [
+      "http://107.150.60.122/live/gdwshd.m3u8",
+      "http://120.76.248.139/live/bfgd/4200000092.m3u8",
+      "http://38.75.136.137:98/gslb/dsdqpub/gdwshd.m3u8?auth=testpub"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/广东卫视.png",
+     "num": 56,
+     "gi": 1
+    },
+    {
+     "n": "广西卫视",
+     "u": [
+      "http://120.76.248.139/live/bfgd/4200000116.m3u8",
+      "http://107.150.60.122/live/gxwshd.m3u8",
+      "http://38.75.136.137:98/gslb/dsdqpub/gxwshd.m3u8?auth=testpub"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/广西卫视.png",
+     "num": 57,
+     "gi": 1
+    },
+    {
+     "n": "海南卫视",
+     "u": [
+      "http://120.76.248.139/live/bfgd/4200000473.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 58,
+     "gi": 1
+    },
+    {
+     "n": "重庆卫视",
+     "u": [
+      "http://107.150.60.122/live/cqwshd.m3u8",
+      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqwshd"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/重庆卫视.png",
+     "num": 59,
+     "gi": 1
+    },
+    {
+     "n": "四川卫视",
+     "u": [
+      "http://107.150.60.122/live/scwshd.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/四川卫视.png",
+     "num": 60,
+     "gi": 1
+    },
+    {
+     "n": "贵州卫视",
+     "u": [
+      "http://107.150.60.122/live/gzwshd.m3u8",
+      "http://38.75.136.137:98/gslb/dsdqpub/gzwshd.m3u8?auth=testpub",
+      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gzwshd"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/贵州卫视.png",
+     "num": 61,
+     "gi": 1
+    },
+    {
+     "n": "云南卫视",
+     "u": [
+      "http://120.76.248.139/live/bfgd/4200000482.m3u8",
+      "http://107.150.60.122/live/ynwshd.m3u8",
+      "http://192.151.150.154/live/ynwshd.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/云南卫视.png",
+     "num": 62,
+     "gi": 1
+    },
+    {
+     "n": "西藏卫视",
+     "u": [
+      "http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/西藏卫视.png",
+     "num": 63,
+     "gi": 1
+    },
+    {
+     "n": "陕西卫视",
+     "u": [
+      "http://107.150.60.122/live/snwshd.m3u8",
+      "http://192.151.150.154/live/snwshd.m3u8",
+      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/陕西卫视.png",
+     "num": 64,
+     "gi": 1
+    },
+    {
+     "n": "甘肃卫视",
+     "u": [
+      "http://218.13.170.98:9901/tsfile/live/0141_1.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/甘肃卫视.png",
+     "num": 65,
+     "gi": 1
+    },
+    {
+     "n": "青海卫视",
+     "u": [
+      "http://120.76.248.139/live/bfgd/4200000111.m3u8",
+      "http://107.150.60.122/live/qhws.m3u8",
+      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=qhws"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/青海卫视.png",
+     "num": 66,
+     "gi": 1
+    },
+    {
+     "n": "宁夏卫视",
+     "u": [
+      "http://107.150.60.122/live/nxws.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/宁夏卫视.png",
+     "num": 67,
+     "gi": 1
+    },
+    {
+     "n": "新疆卫视",
+     "u": [
+      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xjws"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/新疆卫视.png",
+     "num": 68,
+     "gi": 1
+    },
+    {
+     "n": "深圳卫视",
+     "u": [
+      "http://120.76.248.139/live/bfgd/4200000100.m3u8",
+      "http://107.150.60.122/live/szwshd.m3u8",
+      "http://38.75.136.137:98/gslb/dsdqpub/szwshd.m3u8?auth=testpub"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/深圳卫视.png",
+     "num": 69,
+     "gi": 1
+    },
+    {
+     "n": "厦门卫视",
+     "u": [
+      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xmws",
+      "http://192.151.150.154/live/xmws.m3u8",
+      "http://198.204.228.26/live/xmws.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/厦门卫视.png",
+     "num": 70,
+     "gi": 1
+    },
+    {
+     "n": "延边卫视",
+     "u": [
+      "https://srs.iyb983.cn/video/CYS/index.m3u8",
+      "https://srs.iyb983.cn:443/video/CYS/index.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/延边卫视.png",
+     "num": 71,
+     "gi": 1
+    },
+    {
+     "n": "康巴卫视",
+     "u": [
+      "http://110.185.237.164:8888/hls/30/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/康巴卫视.png",
+     "num": 72,
+     "gi": 1
+    },
+    {
+     "n": "人间卫视",
+     "u": [
+      "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://live.zbds.top/logo/人间卫视.png",
+     "num": 73,
+     "gi": 1
+    },
+    {
+     "n": "大湾区卫视",
+     "u": [
+      "http://38.75.136.137:98/gslb/dsdqpub/nfws.m3u8?auth=testpub",
+      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nfws",
+      "http://198.204.228.26/live/nfws.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/大湾区卫视.png",
+     "num": 74,
+     "gi": 1
+    }
+   ]
+  },
+  {
+   "id": "pro",
+   "name": "专业频道",
+   "channels": [
+    {
+     "n": "之江纪录",
+     "u": [
+      "https://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8",
+      "http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8",
+      "https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/之江纪录.png",
+     "num": 75,
+     "gi": 2
+    },
+    {
+     "n": "怀旧剧场",
+     "u": [
+      "http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub",
+      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hjjc"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/怀旧剧场.png",
+     "num": 76,
+     "gi": 2
+    },
+    {
+     "n": "新昌休闲影视",
+     "u": [
+      "https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 77,
+     "gi": 2
+    },
+    {
+     "n": "第一剧场",
+     "u": [
+      "http://107.150.60.122/live/dyjc.m3u8",
+      "http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub",
+      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dyjc"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/第一剧场.png",
+     "num": 78,
+     "gi": 2
+    },
+    {
+     "n": "第一财经",
+     "u": [
+      "http://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/第一财经.png",
+     "num": 79,
+     "gi": 2
+    },
+    {
+     "n": "金川乡村",
+     "u": [
+      "http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/金川乡村.png",
+     "num": 80,
+     "gi": 2
+    },
+    {
+     "n": "音乐现场",
+     "u": [
+      "https://satellitepull.cnr.cn/live/wx32nmgyygb/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/音乐现场.png",
+     "num": 81,
+     "gi": 2
+    },
+    {
+     "n": "风云剧场",
+     "u": [
+      "http://173.208.212.130:8181/720p/fyjc.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/风云剧场.png",
+     "num": 82,
+     "gi": 2
+    },
+    {
+     "n": "风云音乐",
+     "u": [
+      "http://38.75.136.137:98/gslb/dsdqpub/fyyy.m3u8?auth=testpub",
+      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyyy"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/风云音乐.png",
+     "num": 83,
+     "gi": 2
+    }
+   ]
+  },
+  {
+   "id": "oth",
+   "name": "其他频道",
+   "channels": [
+    {
+     "n": "万荣综合",
+     "u": [
+      "http://60.222.246.220:19433/hls1.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/万荣综合.png",
+     "num": 84,
+     "gi": 3
+    },
+    {
+     "n": "东丰",
+     "u": [
+      "http://stream5.jlntv.cn/df/sd/live.m3u8?zjild"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/东丰.png",
+     "num": 85,
+     "gi": 3
+    },
+    {
+     "n": "中国蓝新闻",
+     "u": [
+      "http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/中国蓝新闻.png",
+     "num": 86,
+     "gi": 3
+    },
+    {
+     "n": "九台",
+     "u": [
+      "http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8?zjild"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/九台.png",
+     "num": 87,
+     "gi": 3
+    },
+    {
+     "n": "九台综合",
+     "u": [
+      "http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/九台综合.png",
+     "num": 88,
+     "gi": 3
+    },
+    {
+     "n": "云和新闻综合",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed",
+      "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/云和新闻综合.png",
+     "num": 89,
+     "gi": 3
+    },
+    {
+     "n": "余姚姚江文化",
+     "u": [
+      "https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8",
+      "http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8?zzhed"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/余姚姚江文化.png",
+     "num": 90,
+     "gi": 3
+    },
+    {
+     "n": "余姚新闻综合",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
+      "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/余姚新闻综合.png",
+     "num": 91,
+     "gi": 3
+    },
+    {
+     "n": "余姚综合",
+     "u": [
+      "https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
+      "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?zzhed",
+      "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/余姚综合.png",
+     "num": 92,
+     "gi": 3
+    },
+    {
+     "n": "余杭综合",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed",
+      "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/余杭综合.png",
+     "num": 93,
+     "gi": 3
+    },
+    {
+     "n": "兰溪新闻综合",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXlanxi1/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/兰溪新闻综合.png",
+     "num": 94,
+     "gi": 3
+    },
+    {
+     "n": "兵器科技",
+     "u": [
+      "http://38.75.136.137:98/gslb/dsdqpub/gfjs.m3u8?auth=testpub",
+      "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gfjs"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/兵器科技.png",
+     "num": 95,
+     "gi": 3
+    },
+    {
+     "n": "兵团五师双河新闻综合",
+     "u": [
+      "http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?fbl="
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/兵团五师双河新闻综合.png",
+     "num": 96,
+     "gi": 3
+    },
+    {
+     "n": "双辽",
+     "u": [
+      "http://stream5.jlntv.cn/sl/sd/live.m3u8?zjild"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/双辽.png",
+     "num": 97,
+     "gi": 3
+    },
+    {
+     "n": "古县综合",
+     "u": [
+      "https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/古县综合.png",
+     "num": 98,
+     "gi": 3
+    },
+    {
+     "n": "句容党建",
+     "u": [
+      "http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/句容党建.png",
+     "num": 99,
+     "gi": 3
+    },
+    {
+     "n": "句容影院",
+     "u": [
+      "http://jrlive.jrntv.com/live/_definst_/yingshis/chunklist_w1994429382.m3u8?zjiangsd"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/句容影院.png",
+     "num": 100,
+     "gi": 3
+    },
+    {
+     "n": "句容生活",
+     "u": [
+      "http://jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/句容生活.png",
+     "num": 101,
+     "gi": 3
+    },
+    {
+     "n": "夹江新闻综合",
+     "u": [
+      "http://tvfile.jjrm.org.cn/nmip-media/channellive/channel106282/playlist.m3u8?zsicd"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/夹江新闻综合.png",
+     "num": 102,
+     "gi": 3
+    },
+    {
+     "n": "嵊州新闻综合",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/嵊州新闻综合.png",
+     "num": 103,
+     "gi": 3
+    },
+    {
+     "n": "嵊州综合",
+     "u": [
+      "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 104,
+     "gi": 3
+    },
+    {
+     "n": "嵊泗综合",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXshengsi1/720p.m3u8",
+      "http://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8?zzhed"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/嵊泗综合.png",
+     "num": 105,
+     "gi": 3
+    },
+    {
+     "n": "平湖新闻综合",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8?zzhed"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/平湖新闻综合.png",
+     "num": 106,
+     "gi": 3
+    },
+    {
+     "n": "平湖民生休闲",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8",
+      "http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8?zzhed"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/平湖民生休闲.png",
+     "num": 107,
+     "gi": 3
+    },
+    {
+     "n": "庆元新闻综合",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?fbl="
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/庆元新闻综合.png",
+     "num": 108,
+     "gi": 3
+    },
+    {
+     "n": "庆元综合",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed?",
+      "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/庆元综合.png",
+     "num": 109,
+     "gi": 3
+    },
+    {
+     "n": "开化国家公园",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8zzhed",
+      "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8?zzhed",
+      "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/开化国家公园.png",
+     "num": 110,
+     "gi": 3
+    },
+    {
+     "n": "开化新闻综合",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXkaihua1/720p.m3u8?zzhed"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/开化新闻综合.png",
+     "num": 111,
+     "gi": 3
+    },
+    {
+     "n": "德惠综合",
+     "u": [
+      "http://stream11.jlntv.cn/dehuitv/sd/live.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/德惠综合.png",
+     "num": 112,
+     "gi": 3
+    },
+    {
+     "n": "怀仁综合",
+     "u": [
+      "https://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc-1.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/怀仁综合.png",
+     "num": 113,
+     "gi": 3
+    },
+    {
+     "n": "敦化一套",
+     "u": [
+      "http://stream8.jlntv.cn/dhtv/playlist.m3u8",
+      "http://stream8.jlntv.cn/dhtv/playlist.m3u8?zjild"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/敦化一套.png",
+     "num": 114,
+     "gi": 3
+    },
+    {
+     "n": "数码时代",
+     "u": [
+      "http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8?zzhed"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/数码时代.png",
+     "num": 115,
+     "gi": 3
+    },
+    {
+     "n": "文化精品",
+     "u": [
+      "http://107.150.60.122/live/ysjp.m3u8",
+      "http://38.75.136.137:98/gslb/dsdqpub/ysjp.m3u8?auth=testpub"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/文化精品.png",
+     "num": 116,
+     "gi": 3
+    },
+    {
+     "n": "文成新闻综合",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/文成新闻综合.png",
+     "num": 117,
+     "gi": 3
+    },
+    {
+     "n": "文成综合",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed",
+      "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed?"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/文成综合.png",
+     "num": 118,
+     "gi": 3
+    },
+    {
+     "n": "新昌新聞綜合",
+     "u": [
+      "https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 119,
+     "gi": 3
+    },
+    {
+     "n": "新昌新闻综合",
+     "u": [
+      "https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/新昌新闻综合.png",
+     "num": 120,
+     "gi": 3
+    },
+    {
+     "n": "新昌生活",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/新昌生活.png",
+     "num": 121,
+     "gi": 3
+    },
+    {
+     "n": "新闻综合",
+     "u": [
+      "https://m3u8channel.yunxya.com/nmip-media/channellive/channel100028/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/新闻综合.png",
+     "num": 122,
+     "gi": 3
+    },
+    {
+     "n": "旺苍新闻综合",
+     "u": [
+      "http://channel.wcrmt.cn:80/nmip-media/channellive/channel105268/playlist.m3u8",
+      "http://live.spccmc.com:90/live/spxwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/旺苍新闻综合.png",
+     "num": 123,
+     "gi": 3
+    },
+    {
+     "n": "普陀新闻综合",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/普陀新闻综合.png",
+     "num": 124,
+     "gi": 3
+    },
+    {
+     "n": "普陀电视台",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/普陀电视台.png",
+     "num": 125,
+     "gi": 3
+    },
+    {
+     "n": "朝天综合",
+     "u": [
+      "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel104601/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/朝天综合.png",
+     "num": 126,
+     "gi": 3
+    },
+    {
+     "n": "松潘新闻综合",
+     "u": [
+      "http://live.spccmc.com:90/live/spxwzh.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]",
+      "http://live.spccmc.com:90/live/spxwzh.m3u8?zsicd",
+      "http://live.spccmc.com:90/live/spxwzh.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/松潘新闻综合.png",
+     "num": 127,
+     "gi": 3
+    },
+    {
+     "n": "松阳综合",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8?zzhed?",
+      "http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/松阳综合.png",
+     "num": 128,
+     "gi": 3
+    },
+    {
+     "n": "柳河",
+     "u": [
+      "http://stream5.jlntv.cn/lh/sd/live.m3u8?zjild"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/柳河.png",
+     "num": 129,
+     "gi": 3
+    },
+    {
+     "n": "桦甸",
+     "u": [
+      "http://stream10.jlntv.cn/huadian/sd/live.m3u8?zjild"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/桦甸.png",
+     "num": 130,
+     "gi": 3
+    },
+    {
+     "n": "武义新闻综合",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8",
+      "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8?zzhed"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/武义新闻综合.png",
+     "num": 131,
+     "gi": 3
+    },
+    {
+     "n": "永嘉新闻综合",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXyongjia1/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/永嘉新闻综合.png",
+     "num": 132,
+     "gi": 3
+    },
+    {
+     "n": "江夏新闻综合",
+     "u": [
+      "http://59.175.226.142:280/gb28181/xwzh.m3u8?zhubd"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/江夏新闻综合.png",
+     "num": 133,
+     "gi": 3
+    },
+    {
+     "n": "江津新闻",
+     "u": [
+      "http://222.179.155.21:1935/ch1.m3u8?zzhongqd"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/江津新闻.png",
+     "num": 134,
+     "gi": 3
+    },
+    {
+     "n": "江津新闻综合",
+     "u": [
+      "http://222.179.155.21:1935/ch1.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 135,
+     "gi": 3
+    },
+    {
+     "n": "江津经济生活",
+     "u": [
+      "http://222.179.155.21:1935/ch0.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 136,
+     "gi": 3
+    },
+    {
+     "n": "汪清",
+     "u": [
+      "http://stream5.jlntv.cn/wq/sd/live.m3u8?zjild"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/汪清.png",
+     "num": 137,
+     "gi": 3
+    },
+    {
+     "n": "汪清综合",
+     "u": [
+      "http://stream5.jlntv.cn/wq/sd/live.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/汪清综合.png",
+     "num": 138,
+     "gi": 3
+    },
+    {
+     "n": "沐川综合",
+     "u": [
+      "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/沐川综合.png",
+     "num": 139,
+     "gi": 3
+    },
+    {
+     "n": "泸县新闻综合",
+     "u": [
+      "http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8",
+      "http://lxfile.lxxcb.cn:80/nmip-media/channellive/channel103799/playlist.m3u8",
+      "http://lxfile.lxxcb.cn/nmip-media/channellive/channel103799/playlist.m3u8?zsicd"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/泸县新闻综合.png",
+     "num": 140,
+     "gi": 3
+    },
+    {
+     "n": "洞头综合",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8",
+      "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?zzhed?"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/洞头综合.png",
+     "num": 141,
+     "gi": 3
+    },
+    {
+     "n": "津南一套",
+     "u": [
+      "http://play.jinnantv.top/live/JNTV1.m3u8?ztianjd"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/津南一套.png",
+     "num": 142,
+     "gi": 3
+    },
+    {
+     "n": "海宁新闻综合",
+     "u": [
+      "https://p2hs.vzan.com/slowlive/317913155078575177/live.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/海宁新闻综合.png",
+     "num": 143,
+     "gi": 3
+    },
+    {
+     "n": "滨海新闻综合",
+     "u": [
+      "http://traffic.jbh.tjbh.com/live/bhtv10/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/滨海新闻综合.png",
+     "num": 144,
+     "gi": 3
+    },
+    {
+     "n": "珲春新闻",
+     "u": [
+      "http://stream8.jlntv.cn/hctv/sd/live.m3u8?zjild"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/珲春新闻.png",
+     "num": 145,
+     "gi": 3
+    },
+    {
+     "n": "璧山综合",
+     "u": [
+      "http://222.179.42.129:8181/hls1.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/璧山综合.png",
+     "num": 146,
+     "gi": 3
+    },
+    {
+     "n": "磐石",
+     "u": [
+      "http://stream5.jlntv.cn/ps/sd/live.m3u8?zjild"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/磐石.png",
+     "num": 147,
+     "gi": 3
+    },
+    {
+     "n": "缙云新闻综合",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/缙云新闻综合.png",
+     "num": 148,
+     "gi": 3
+    },
+    {
+     "n": "缙云综合",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed?",
+      "http://l.cztvcloud.com/channels/lantian/SXjinyun1/720p.m3u8?zzhed"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/缙云综合.png",
+     "num": 149,
+     "gi": 3
+    },
+    {
+     "n": "舒兰新闻",
+     "u": [
+      "http://stream8.jlntv.cn/shulan/sd/live.m3u8?zjild"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/舒兰新闻.png",
+     "num": 150,
+     "gi": 3
+    },
+    {
+     "n": "舒兰新闻综合",
+     "u": [
+      "http://stream8.jlntv.cn/shulan/sd/live.m3u8?_upt=332db6421699196585"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/舒兰新闻综合.png",
+     "num": 151,
+     "gi": 3
+    },
+    {
+     "n": "苍南新闻综合",
+     "u": [
+      "https://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/苍南新闻综合.png",
+     "num": 152,
+     "gi": 3
+    },
+    {
+     "n": "荣昌综合",
+     "u": [
+      "http://183.64.181.25:40023/rongchang01.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 153,
+     "gi": 3
+    },
+    {
+     "n": "荥经综合",
+     "u": [
+      "https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/荥经综合.png",
+     "num": 154,
+     "gi": 3
+    },
+    {
+     "n": "萧山新闻综合",
+     "u": [
+      "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/萧山新闻综合.png",
+     "num": 155,
+     "gi": 3
+    },
+    {
+     "n": "萧山生活",
+     "u": [
+      "https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8",
+      "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8",
+      "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/萧山生活.png",
+     "num": 156,
+     "gi": 3
+    },
+    {
+     "n": "萧山综合",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/萧山综合.png",
+     "num": 157,
+     "gi": 3
+    },
+    {
+     "n": "蕭山生活頻道",
+     "u": [
+      "https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 158,
+     "gi": 3
+    },
+    {
+     "n": "衢江新闻综合",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXqujiang1/720p.m3u8?zzhed"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/衢江新闻综合.png",
+     "num": 159,
+     "gi": 3
+    },
+    {
+     "n": "诸暨新闻综合",
+     "u": [
+      "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8",
+      "http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/诸暨新闻综合.png",
+     "num": 160,
+     "gi": 3
+    },
+    {
+     "n": "象山新闻综合",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/象山新闻综合.png",
+     "num": 161,
+     "gi": 3
+    },
+    {
+     "n": "象山综合",
+     "u": [
+      "http://play-sh13.quklive.com/live/1702360350551252.m3u8?auth_key=2037107484-800189c57a5a44d3b823b60cf84f6756-0-a6f6828a62d5c167cff5e68735fa0d39",
+      "http://l.cztvcloud.com/channels/lantian/SXxiangshan1/720p.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/象山综合.png",
+     "num": 162,
+     "gi": 3
+    },
+    {
+     "n": "辉南新闻",
+     "u": [
+      "http://stream5.jlntv.cn/hn/sd/live.m3u8?zjild"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/辉南新闻.png",
+     "num": 163,
+     "gi": 3
+    },
+    {
+     "n": "辉南新闻综合",
+     "u": [
+      "http://stream5.jlntv.cn/hn/sd/live.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/辉南新闻综合.png",
+     "num": 164,
+     "gi": 3
+    },
+    {
+     "n": "遂昌综合",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8?zzhed"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/遂昌综合.png",
+     "num": 165,
+     "gi": 3
+    },
+    {
+     "n": "都市剧场",
+     "u": [
+      "https://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/都市剧场.png",
+     "num": 166,
+     "gi": 3
+    },
+    {
+     "n": "金川新闻综合",
+     "u": [
+      "http://139.203.180.9:90/live/zhxw.m3u8",
+      "http://live.jinchuanrmt.com:90/live/zhxw.m3u8?zsicd"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/金川新闻综合.png",
+     "num": 167,
+     "gi": 3
+    },
+    {
+     "n": "长子综合",
+     "u": [
+      "https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/长子综合.png",
+     "num": 168,
+     "gi": 3
+    },
+    {
+     "n": "青川综合",
+     "u": [
+      "http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/青川综合.png",
+     "num": 169,
+     "gi": 3
+    },
+    {
+     "n": "青田电视台",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXqingtian1/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/青田电视台.png",
+     "num": 170,
+     "gi": 3
+    },
+    {
+     "n": "靖江新闻綜合",
+     "u": [
+      "http://visit.jjbctv.com:1935/live/xwzhmb/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 171,
+     "gi": 3
+    },
+    {
+     "n": "餘姚姚江文化",
+     "u": [
+      "https://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 172,
+     "gi": 3
+    },
+    {
+     "n": "龙井",
+     "u": [
+      "http://stream8.jlntv.cn/ljtv/sd/live.m3u8?zjild"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/龙井.png",
+     "num": 173,
+     "gi": 3
+    },
+    {
+     "n": "龙泉新闻综合",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXlongquan1/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/龙泉新闻综合.png",
+     "num": 174,
+     "gi": 3
+    },
+    {
+     "n": "龙游新闻综合",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXlongyou1/720p.m3u8?zzhed"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/龙游新闻综合.png",
+     "num": 175,
+     "gi": 3
+    },
+    {
+     "n": "龙游生活娱乐",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8?zzhed"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/龙游生活娱乐.png",
+     "num": 176,
+     "gi": 3
+    }
+   ]
+  },
+  {
+   "id": "p_北京",
+   "name": "北京",
+   "channels": [
+    {
+     "n": "北京新闻",
+     "u": [
+      "https://satellitepull.cnr.cn/live/wxbjxwgb/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/北京新闻.png",
+     "num": 177,
+     "gi": 4
+    }
+   ]
+  },
+  {
+   "id": "p_山西",
+   "name": "山西",
+   "channels": [
+    {
+     "n": "太谷新闻综合",
+     "u": [
+      "https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&tpid=1516989100&type=0"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/太谷新闻综合.png",
+     "num": 178,
+     "gi": 5
+    },
+    {
+     "n": "汾西综合",
+     "u": [
+      "https://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c9260100c/be3fdf07606145739ab2c4b80fe0136a.m3u8?zshanxd"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/汾西综合.png",
+     "num": 179,
+     "gi": 5
+    }
+   ]
+  },
+  {
+   "id": "p_内蒙古",
+   "name": "内蒙古",
+   "channels": [
+    {
+     "n": "内蒙古2套蒙语文化频道",
+     "u": [
+      "http://play1-qk.nmtv.cn/live/1769652109096027.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/kpsjahG.png",
+     "num": 180,
+     "gi": 6
+    },
+    {
+     "n": "赤峰综合新闻频道",
+     "u": [
+      "http://play1-qk.nmtv.cn/live/1735546697341033.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.tvchinese.net/uploads/tv/cfxwzhpd.jpg",
+     "num": 181,
+     "gi": 6
+    }
+   ]
+  },
+  {
+   "id": "p_吉林",
+   "name": "吉林",
+   "channels": [
+    {
+     "n": "吉林乡村",
+     "u": [
+      "https://satellitepull.cnr.cn/live/wxjlxcgb/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/吉林乡村.png",
+     "num": 182,
+     "gi": 7
+    },
+    {
+     "n": "吉林乡村频道",
+     "u": [
+      "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.tvchinese.net/uploads/tv/jlxcpd.jpg",
+     "num": 183,
+     "gi": 7
+    },
+    {
+     "n": "吉林城市频道",
+     "u": [
+      "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/7e8474e6daea44ccaa5aa2300191439e/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.tvchinese.net/uploads/tv/jldspd.jpg",
+     "num": 184,
+     "gi": 7
+    },
+    {
+     "n": "吉林市新闻综合",
+     "u": [
+      "https://stream2.jlntv.cn/jilin1/sd/live.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 185,
+     "gi": 7
+    },
+    {
+     "n": "吉林影视频道",
+     "u": [
+      "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.tvchinese.net/uploads/tv/jlyspd.jpg",
+     "num": 186,
+     "gi": 7
+    },
+    {
+     "n": "吉林生活频道",
+     "u": [
+      "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.tvchinese.net/uploads/tv/jlshpd.jpg",
+     "num": 187,
+     "gi": 7
+    },
+    {
+     "n": "四平新闻综合",
+     "u": [
+      "https://stream2.jlntv.cn/sptv/sd/live.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 188,
+     "gi": 7
+    },
+    {
+     "n": "四平电视台",
+     "u": [
+      "http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.tvchinese.net/uploads/tv/sptv1.jpg",
+     "num": 189,
+     "gi": 7
+    },
+    {
+     "n": "延边 Cinese综合频道",
+     "u": [
+      "https://srs.iybtv.cn/video/YBTV11/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.tvchinese.net/uploads/tv/ybtv2.jpg",
+     "num": 190,
+     "gi": 7
+    },
+    {
+     "n": "延边2",
+     "u": [
+      "http://stream5.jlntv.cn/wq/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/延边2.png",
+     "num": 191,
+     "gi": 7
+    },
+    {
+     "n": "延边新闻综合",
+     "u": [
+      "https://stream2.jlntv.cn/jlyb/sd/live.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 192,
+     "gi": 7
+    },
+    {
+     "n": "松原新闻综合",
+     "u": [
+      "https://stream2.jlntv.cn/sytv/sd/live.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 193,
+     "gi": 7
+    },
+    {
+     "n": "白城新闻综合",
+     "u": [
+      "https://stream2.jlntv.cn/baicheng1/sd/live.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 194,
+     "gi": 7
+    },
+    {
+     "n": "白城电视台",
+     "u": [
+      "https://stream2.jlntv.cn/baicheng1/sd/live.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.tvchinese.net/uploads/tv/baicheng.jpg",
+     "num": 195,
+     "gi": 7
+    },
+    {
+     "n": "白山公共",
+     "u": [
+      "http://stream8.jlntv.cn/baishan2/playlist.m3u8?zjild"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/白山公共.png",
+     "num": 196,
+     "gi": 7
+    },
+    {
+     "n": "白山新闻综合",
+     "u": [
+      "https://stream2.jlntv.cn/baishan1/sd/live.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 197,
+     "gi": 7
+    },
+    {
+     "n": "辽源新闻综合",
+     "u": [
+      "https://stream2.jlntv.cn/liaoyuan1/sd/live.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 198,
+     "gi": 7
+    },
+    {
+     "n": "通化县",
+     "u": [
+      "http://stream5.jlntv.cn/thx/sd/live.m3u8?zjild"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/通化县.png",
+     "num": 199,
+     "gi": 7
+    },
+    {
+     "n": "通化新闻",
+     "u": [
+      "https://stream2.jlntv.cn/tonghua1/sd/live.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 200,
+     "gi": 7
+    },
+    {
+     "n": "通化电视台",
+     "u": [
+      "https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8",
+      "http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.tvchinese.net/uploads/tv/thtv1.jpg",
+     "num": 201,
+     "gi": 7
+    },
+    {
+     "n": "长白山电视台",
+     "u": [
+      "http://stream8.jlntv.cn/cbstv/sd/live.m3u8?zjild"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/长白山电视台.png",
+     "num": 202,
+     "gi": 7
+    }
+   ]
+  },
+  {
+   "id": "p_黑龙江",
+   "name": "黑龙江",
+   "channels": [
+    {
+     "n": "黑龙江文体",
+     "u": [
+      "https://idclive.hljtv.com:4430/live/hljwy_hd.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/黑龙江文体.png",
+     "num": 203,
+     "gi": 8
+    },
+    {
+     "n": "黑龙江都市",
+     "u": [
+      "https://idclive.hljtv.com:4430/live/dushi_hd.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/黑龙江都市.png",
+     "num": 204,
+     "gi": 8
+    }
+   ]
+  },
+  {
+   "id": "p_上海",
+   "name": "上海",
+   "channels": [
+    {
+     "n": "上海第一财经",
+     "u": [
+      "https://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/上海第一财经.png",
+     "num": 205,
+     "gi": 9
+    },
+    {
+     "n": "南国都市",
+     "u": [
+      "https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de",
+      "http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://gh.tryxd.cn/raw.githubusercontent.com/suxuang/myIPTV/main/tvlog/南国都市.png",
+     "num": 206,
+     "gi": 9
+    }
+   ]
+  },
+  {
+   "id": "p_江苏",
+   "name": "江苏",
+   "channels": [
+    {
+     "n": "南京教科",
+     "u": [
+      "http://nklive.nbs.cn/hls/75b3c462-b831-4de7-a34b-5d3221db2069/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/南京教科.png",
+     "num": 207,
+     "gi": 10
+    },
+    {
+     "n": "南京新闻综合",
+     "u": [
+      "http://nklive.nbs.cn/hls/d511bc9d-a694-4453-b3a2-4fc842cc97a1/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/南京新闻综合.png",
+     "num": 208,
+     "gi": 10
+    },
+    {
+     "n": "江苏公共新闻频道",
+     "u": [
+      "https://jiangning-tv-playing-t.cm.jstv.com/jiangning-tv/jnxwzh.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.tvchinese.net/uploads/tv/jsgg.jpg",
+     "num": 209,
+     "gi": 10
+    },
+    {
+     "n": "苏州4K",
+     "u": [
+      "https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://gitee.com/suxuang/logo/raw/master/mylogo/苏州4K.png",
+     "num": 210,
+     "gi": 10
+    },
+    {
+     "n": "苏州4k",
+     "u": [
+      "https://live-auth.51kandianshi.com/szgd/csztv1.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/苏州4k.png",
+     "num": 211,
+     "gi": 10
+    },
+    {
+     "n": "苏州文化生活",
+     "u": [
+      "https://live-auth.51kandianshi.com/szgd/csztv3.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/苏州文化生活.png",
+     "num": 212,
+     "gi": 10
+    },
+    {
+     "n": "苏州新闻综合",
+     "u": [
+      "https://live-auth.51kandianshi.com/szgd/csztv1.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/苏州新闻综合.png",
+     "num": 213,
+     "gi": 10
+    },
+    {
+     "n": "苏州生活资讯",
+     "u": [
+      "https://live-auth.51kandianshi.com/szgd/csztv5.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/苏州生活资讯.png",
+     "num": 214,
+     "gi": 10
+    },
+    {
+     "n": "苏州社会经济",
+     "u": [
+      "https://live-auth.51kandianshi.com/szgd/csztv2.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/苏州社会经济.png",
+     "num": 215,
+     "gi": 10
+    },
+    {
+     "n": "镇江二套社会民生",
+     "u": [
+      "http://zjtv-wshls.homecdn.com/live/2aa16.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/镇江二套社会民生.png",
+     "num": 216,
+     "gi": 10
+    },
+    {
+     "n": "镇江新闻综合",
+     "u": [
+      "http://cm-wshls.homecdn.com/live/2aa50.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/镇江新闻综合.png",
+     "num": 217,
+     "gi": 10
+    }
+   ]
+  },
+  {
+   "id": "p_浙江",
+   "name": "浙江",
+   "channels": [
+    {
+     "n": "上虞1新闻综合",
+     "u": [
+      "https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 218,
+     "gi": 11
+    },
+    {
+     "n": "上虞3新商都",
+     "u": [
+      "https://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 219,
+     "gi": 11
+    },
+    {
+     "n": "上虞文化影院",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/上虞文化影院.png",
+     "num": 220,
+     "gi": 11
+    },
+    {
+     "n": "上虞新商都",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/上虞新商都.png",
+     "num": 221,
+     "gi": 11
+    },
+    {
+     "n": "上虞新闻综合",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8?zzhed"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/上虞新闻综合.png",
+     "num": 222,
+     "gi": 11
+    },
+    {
+     "n": "上虞經濟文化",
+     "u": [
+      "https://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 223,
+     "gi": 11
+    },
+    {
+     "n": "东阳影视生活",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/东阳影视生活.png",
+     "num": 224,
+     "gi": 11
+    },
+    {
+     "n": "嘉兴新闻综合",
+     "u": [
+      "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/嘉兴新闻综合.png",
+     "num": 225,
+     "gi": 11
+    },
+    {
+     "n": "浙江 TVInternational",
+     "u": [
+      "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 226,
+     "gi": 11
+    },
+    {
+     "n": "浙江休闲台",
+     "u": [
+      "http://ali-m-l.cztv.com/channels/lantian/channel006/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/浙江休闲台.png",
+     "num": 227,
+     "gi": 11
+    },
+    {
+     "n": "浙江公共新闻",
+     "u": [
+      "http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8",
+      "http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/浙江公共新闻.png",
+     "num": 228,
+     "gi": 11
+    },
+    {
+     "n": "浙江国际",
+     "u": [
+      "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
+      "http://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/浙江国际.png",
+     "num": 229,
+     "gi": 11
+    },
+    {
+     "n": "浙江国际频道",
+     "u": [
+      "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/XOL1Hph.png",
+     "num": 230,
+     "gi": 11
+    },
+    {
+     "n": "浙江少儿",
+     "u": [
+      "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
+      "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8?"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://gitee.com/suxuang/TVlogo/raw/main/img/Zhejiang6.png",
+     "num": 231,
+     "gi": 11
+    },
+    {
+     "n": "浙江教科",
+     "u": [
+      "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
+      "http://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/浙江教科.png",
+     "num": 232,
+     "gi": 11
+    },
+    {
+     "n": "浙江教科影视",
+     "u": [
+      "http://ali-vl.cztv.com/channels/lantian/channel004/360p.m3u8",
+      "http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8",
+      "http://ali-m-l.cztv.com/channels/lantian/channel003/360p.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/浙江教科影视.png",
+     "num": 233,
+     "gi": 11
+    },
+    {
+     "n": "浙江教育",
+     "u": [
+      "http://ali-m-l.cztv.com/channels/lantian/channel04/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/浙江教育.png",
+     "num": 234,
+     "gi": 11
+    },
+    {
+     "n": "浙江数码时代",
+     "u": [
+      "http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8",
+      "http://ali-m-l.cztv.com/channels/lantian/channel12/720p.m3u8?zzhed"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/浙江数码时代.png",
+     "num": 235,
+     "gi": 11
+    },
+    {
+     "n": "浙江新闻",
+     "u": [
+      "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8?",
+      "http://ali-m-l.cztv.com/channels/lantian/channel007/720p.m3u8",
+      "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/浙江新闻.png",
+     "num": 236,
+     "gi": 11
+    },
+    {
+     "n": "浙江民生",
+     "u": [
+      "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8?",
+      "http://ali-m-l.cztv.com/channels/lantian/channel06/720p.m3u8",
+      "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/浙江民生.png",
+     "num": 237,
+     "gi": 11
+    },
+    {
+     "n": "浙江民生休闲",
+     "u": [
+      "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/浙江民生休闲.png",
+     "num": 238,
+     "gi": 11
+    },
+    {
+     "n": "浙江留学",
+     "u": [
+      "http://ali-vl.cztv.com/channels/lantian/channel009/360p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/浙江留学.png",
+     "num": 239,
+     "gi": 11
+    },
+    {
+     "n": "浙江经济",
+     "u": [
+      "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8?",
+      "http://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+      "http://ali-m-l.cztv.com/channels/lantian/channel03/720p.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/浙江经济.png",
+     "num": 240,
+     "gi": 11
+    },
+    {
+     "n": "浙江经济生活",
+     "u": [
+      "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+      "http://ali-m-l.cztv.com/channels/lantian/channel03/1080p.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/浙江经济生活.png",
+     "num": 241,
+     "gi": 11
+    },
+    {
+     "n": "浙江经视",
+     "u": [
+      "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+      "http://ali-m-l.cztv.com/channels/lantian/channel003/720p.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/浙江经视.png",
+     "num": 242,
+     "gi": 11
+    },
+    {
+     "n": "浙江遂昌",
+     "u": [
+      "http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/浙江遂昌.png",
+     "num": 243,
+     "gi": 11
+    },
+    {
+     "n": "浙江钱江",
+     "u": [
+      "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?",
+      "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8",
+      "http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/浙江钱江.png",
+     "num": 244,
+     "gi": 11
+    },
+    {
+     "n": "浙江钱江都市",
+     "u": [
+      "http://ali-xwl.cztv.com/live/channel021080Plxw.m3u8",
+      "http://ali-xwl.cztv.com/live/channel02720Plxw.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/钱江都市.png",
+     "num": 245,
+     "gi": 11
+    },
+    {
+     "n": "浙江钱江频道",
+     "u": [
+      "http://ali-m-l.cztv.com/channels/lantian/channel02/1080p.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://gcore.jsdelivr.net/gh/yuanzl77/TVlogo@master/png/浙江钱江频道.png",
+     "num": 246,
+     "gi": 11
+    },
+    {
+     "n": "湖州公共民生",
+     "u": [
+      "http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/湖州公共民生.png",
+     "num": 247,
+     "gi": 11
+    },
+    {
+     "n": "湖州文化娱乐",
+     "u": [
+      "http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/湖州文化娱乐.png",
+     "num": 248,
+     "gi": 11
+    },
+    {
+     "n": "湖州新闻综合",
+     "u": [
+      "http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/湖州新闻综合.png",
+     "num": 249,
+     "gi": 11
+    },
+    {
+     "n": "绍兴公共",
+     "u": [
+      "http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/绍兴公共.png",
+     "num": 250,
+     "gi": 11
+    },
+    {
+     "n": "绍兴电视台公共",
+     "u": [
+      "http://live.shaoxing.com.cn/video/s10001-sxtv2/index.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/绍兴电视台公共.png",
+     "num": 251,
+     "gi": 11
+    }
+   ]
+  },
+  {
+   "id": "p_安徽",
+   "name": "安徽",
+   "channels": [
+    {
+     "n": "亳州农村",
+     "u": [
+      "http://zbbf2.ahbztv.com/live/418.m3u8",
+      "http://zbbf2.ahbztv.com/live/418.m3u8?zanhd"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/亳州农村.png",
+     "num": 252,
+     "gi": 12
+    },
+    {
+     "n": "亳州新闻",
+     "u": [
+      "http://zbbf2.ahbztv.com/live/416.m3u8?zanhd"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/亳州新闻.png",
+     "num": 253,
+     "gi": 12
+    },
+    {
+     "n": "广德生活",
+     "u": [
+      "https://live.gdtv.ah.cn/live/newsTV.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/广德生活.png",
+     "num": 254,
+     "gi": 12
+    },
+    {
+     "n": "祁门综合",
+     "u": [
+      "http://zbbf2.ahbztv.com/live/416.m3u8?zanhd"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/祁门综合.png",
+     "num": 255,
+     "gi": 12
+    }
+   ]
+  },
+  {
+   "id": "p_福建",
+   "name": "福建",
+   "channels": [
+    {
+     "n": "云霄综合",
+     "u": [
+      "https://live.zzyxxw.com:2443/live/xwzh.m3u8",
+      "http://live.zzyxxw.com:85/live/xwzh.m3u8?fujian",
+      "http://live.zzyxxw.com:85/live/xwzh.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/云霄综合.png",
+     "num": 256,
+     "gi": 13
+    },
+    {
+     "n": "福州少儿",
+     "u": [
+      "http://live.zohi.tv/video/s10001-fztv-4/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/福州少儿.png",
+     "num": 257,
+     "gi": 13
+    },
+    {
+     "n": "福州广播电视台新闻综合频道",
+     "u": [
+      "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 258,
+     "gi": 13
+    },
+    {
+     "n": "福州广播电视台都市生活频道",
+     "u": [
+      "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 259,
+     "gi": 13
+    },
+    {
+     "n": "福州生活",
+     "u": [
+      "http://live.zohi.tv:80/video/s10001-fztv-3/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/福州生活.png",
+     "num": 260,
+     "gi": 13
+    },
+    {
+     "n": "福州电视台少儿频道",
+     "u": [
+      "http://live.zohi.tv/video/s10001-fztv-4/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 261,
+     "gi": 13
+    },
+    {
+     "n": "福建 Straits电视台",
+     "u": [
+      "http://ip1.xiaomidadi.cn:8004/pull/Jz1noGIw0vdIts18/hls.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/oNM7aiL.png",
+     "num": 262,
+     "gi": 13
+    },
+    {
+     "n": "福建少儿频道",
+     "u": [
+      "http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/0lhiBNa.png",
+     "num": 263,
+     "gi": 13
+    },
+    {
+     "n": "福建新闻",
+     "u": [
+      "http://satellitepull.cnr.cn/live/wx32fjxwgb/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/福建新闻.png",
+     "num": 264,
+     "gi": 13
+    },
+    {
+     "n": "福建经济",
+     "u": [
+      "http://satellitepull.cnr.cn/live/wx32fjdnjjgb/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/福建经济.png",
+     "num": 265,
+     "gi": 13
+    }
+   ]
+  },
+  {
+   "id": "p_河南",
+   "name": "河南",
+   "channels": [
+    {
+     "n": "新野综合",
+     "u": [
+      "http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8?zhend",
+      "http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8?zhend?",
+      "http://tvpull.dxhmt.cn:9081/tv/11329-1.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/新野综合.png",
+     "num": 266,
+     "gi": 14
+    },
+    {
+     "n": "永城综合",
+     "u": [
+      "http://tvpull.dxhmt.cn:9081/tv/11481-1.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/永城综合.png",
+     "num": 267,
+     "gi": 14
+    },
+    {
+     "n": "荥阳综合",
+     "u": [
+      "http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8",
+      "http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8?wsSecret=df15530a0abec41b14bca00fc96270d1&wsTime=1654956569",
+      "http://tvpull.dxhmt.cn:9081/tv/10182-1.m3u8?zhend"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/荥阳综合.png",
+     "num": 268,
+     "gi": 14
+    }
+   ]
+  },
+  {
+   "id": "p_湖北",
+   "name": "湖北",
+   "channels": [
+    {
+     "n": "宜昌 SanxiaTravel&生活频道",
+     "u": [
+      "https://liveplay.ycrmt.cn/sxgd/lysh.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.tvchinese.net/uploads/tv/ycsxlysh.jpg",
+     "num": 269,
+     "gi": 15
+    },
+    {
+     "n": "宜昌 Sanxia综合频道",
+     "u": [
+      "https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.tvchinese.net/uploads/tv/ycsxggpd.jpg",
+     "num": 270,
+     "gi": 15
+    },
+    {
+     "n": "荆门新闻综合",
+     "u": [
+      "https://stream.jmtv.com.cn/xwzh/playlist.m3u8?_upt=3e28e7271664278691",
+      "http://stream.jmtv.com.cn/xwzh/sd/live.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/荆门新闻综合.png",
+     "num": 271,
+     "gi": 15
+    },
+    {
+     "n": "荆门综合新闻频道",
+     "u": [
+      "https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.tvchinese.net/uploads/tv/jmsxwpd.jpg",
+     "num": 272,
+     "gi": 15
+    }
+   ]
+  },
+  {
+   "id": "p_湖南",
+   "name": "湖南",
+   "channels": [
+    {
+     "n": "湖南经济频道",
+     "u": [
+      "https://p8.vzan.com/slowlive/415983998730568937/live.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.tvchinese.net/uploads/tv/hnjs.jpg",
+     "num": 273,
+     "gi": 16
+    }
+   ]
+  },
+  {
+   "id": "p_广东",
+   "name": "广东",
+   "channels": [
+    {
+     "n": "东莞新闻综合",
+     "u": [
+      "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/东莞新闻综合.png",
+     "num": 274,
+     "gi": 17
+    },
+    {
+     "n": "东莞综合新闻频道",
+     "u": [
+      "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.tvchinese.net/uploads/tv/dgtv1.jpg",
+     "num": 275,
+     "gi": 17
+    },
+    {
+     "n": "广州新闻",
+     "u": [
+      "http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/广州新闻.png",
+     "num": 276,
+     "gi": 17
+    },
+    {
+     "n": "广州综合",
+     "u": [
+      "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59cbcbe1370&txTime=18d00acf488",
+      "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487",
+      "http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/广州综合.png",
+     "num": 277,
+     "gi": 17
+    },
+    {
+     "n": "潮州公共频道",
+     "u": [
+      "http://113.64.146.48:1688/hls/4/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/8YIrgB7.png",
+     "num": 278,
+     "gi": 17
+    }
+   ]
+  },
+  {
+   "id": "p_广西",
+   "name": "广西",
+   "channels": [
+    {
+     "n": "南宁影视娱乐",
+     "u": [
+      "http://hls.nntv.cn/nnlive/YSYL_244.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/南宁影视娱乐.png",
+     "num": 279,
+     "gi": 18
+    },
+    {
+     "n": "广西国际",
+     "u": [
+      "https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/广西国际.png",
+     "num": 280,
+     "gi": 18
+    },
+    {
+     "n": "来宾综合",
+     "u": [
+      "http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/来宾综合.png",
+     "num": 281,
+     "gi": 18
+    }
+   ]
+  },
+  {
+   "id": "p_四川",
+   "name": "四川",
+   "channels": [
+    {
+     "n": "乐至综合",
+     "u": [
+      "http://175.155.106.72:89/live1/live1.m3u8?zsicd"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/乐至综合.png",
+     "num": 282,
+     "gi": 19
+    },
+    {
+     "n": "井研综合",
+     "u": [
+      "http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/井研综合.png",
+     "num": 283,
+     "gi": 19
+    },
+    {
+     "n": "剑阁综合",
+     "u": [
+      "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel105549/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://tb.zbds.top/logo/剑阁综合.png",
+     "num": 284,
+     "gi": 19
+    },
+    {
+     "n": "名山综合",
+     "u": [
+      "https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/名山综合.png",
+     "num": 285,
+     "gi": 19
+    },
+    {
+     "n": "广元公共",
+     "u": [
+      "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel101257/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/广元公共.png",
+     "num": 286,
+     "gi": 19
+    },
+    {
+     "n": "广元综合",
+     "u": [
+      "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel100999/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/广元综合.png",
+     "num": 287,
+     "gi": 19
+    },
+    {
+     "n": "广安公共",
+     "u": [
+      "http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8?zsicd",
+      "http://live1.gatv.com.cn:85/live/GGPD.m3u8",
+      "http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/广安公共.png",
+     "num": 288,
+     "gi": 19
+    }
+   ]
+  },
+  {
+   "id": "p_云南",
+   "name": "云南",
+   "channels": [
+    {
+     "n": "云南娱乐",
+     "u": [
+      "https://hwapi.yntv.net/62hdvf/q9vs1b.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/云南娱乐.png",
+     "num": 289,
+     "gi": 20
+    },
+    {
+     "n": "云南都市",
+     "u": [
+      "https://hwapi.yntv.net/62hdvf/rjwt14.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/云南都市.png",
+     "num": 290,
+     "gi": 20
+    },
+    {
+     "n": "楚雄新闻频道",
+     "u": [
+      "http://hwapi.yntv.net/ew265l/848y54.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.tvchinese.net/uploads/tv/chuxiongtv.jpg",
+     "num": 291,
+     "gi": 20
+    }
+   ]
+  },
+  {
+   "id": "p_西藏",
+   "name": "西藏",
+   "channels": [
+    {
+     "n": "西藏藏语频道",
+     "u": [
+      "https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/NtvfnVV.png",
+     "num": 292,
+     "gi": 21
+    }
+   ]
+  },
+  {
+   "id": "p_甘肃",
+   "name": "甘肃",
+   "channels": [
+    {
+     "n": "嘉峪关综合",
+     "u": [
+      "http://play.kankanlive.com/live/1720583434627241.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/嘉峪关综合.png",
+     "num": 293,
+     "gi": 22
+    },
+    {
+     "n": "天祝综合",
+     "u": [
+      "https://play.kankanlive.com/live/1656487214793905.m3u8",
+      "http://play.kankanlive.com/live/1656487214793905.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/天祝综合.png",
+     "num": 294,
+     "gi": 22
+    },
+    {
+     "n": "张掖新闻综合",
+     "u": [
+      "https://play.kankanlive.com/live/1720583434627241.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/张掖新闻综合.png",
+     "num": 295,
+     "gi": 22
+    },
+    {
+     "n": "甘肃经济",
+     "u": [
+      "https://satellitepull.cnr.cn/live/wxgshhzs/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/甘肃经济.png",
+     "num": 296,
+     "gi": 22
+    },
+    {
+     "n": "甘肃都市",
+     "u": [
+      "https://satellitepull.cnr.cn/live/wxgsdstb/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/甘肃都市.png",
+     "num": 297,
+     "gi": 22
+    },
+    {
+     "n": "白银综合",
+     "u": [
+      "http://play.kankanlive.com/live/1720408089419110.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/白银综合.png",
+     "num": 298,
+     "gi": 22
+    }
+   ]
+  },
+  {
+   "id": "p_新疆",
+   "name": "新疆",
+   "channels": [
+    {
+     "n": "兵团八师石河子新闻综合",
+     "u": [
+      "http://124.88.144.73:1935/live/xwzh/playlist.m3u8?zxinjd"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://livecdn.zbds.org/logo/兵团八师石河子新闻综合.png",
+     "num": 299,
+     "gi": 23
+    },
+    {
+     "n": "新疆2套",
+     "u": [
+      "https://hls.quklive.com/live/play-sh-21.quklive.com/1777511615189085.m3u8?auth_key=2092871636-a39d8614688744d0b170b856b086ba80-0-33900446b83fa0b5befeb6bedbcd51a0",
+      "https://infolive.hongshannet.cn/RedHillEye/1781077833267957853648adb1cc9957853648adb1cc9.m3u8?auth_key=1812613833-0-0-4dabcc60fbe41e40712b37dbf24dc877"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://i.imgur.com/GXFLqxx.png",
+     "num": 300,
+     "gi": 23
+    },
+    {
+     "n": "新疆电视台3",
+     "u": [
+      "https://st-video.xjmty.com/fs/livedit/e55abfa37af26e19/8ce9971c2177b3dd.m3u8",
+      "http://120.70.60.179:9901/tsfile/live/1006_1.m3u8?authid=0&key=txiptv&playlive=1",
+      "http://218.84.35.38:3000/m3u8/live/tctv-2/index.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h",
+      "h"
+     ],
+     "logo": "https://i.imgur.com/l8S5qQB.png",
+     "num": 301,
+     "gi": 23
+    },
+    {
+     "n": "新疆电视台8",
+     "u": [
+      "http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/JJw1Ndc.png",
+     "num": 302,
+     "gi": 23
+    }
+   ]
+  },
+  {
+   "id": "gat",
+   "name": "港澳台",
+   "channels": [
+    {
+     "n": "TVBS-Asia",
+     "u": [
+      "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/4S1rkhm.png",
+     "num": 303,
+     "gi": 24
+    },
+    {
+     "n": "TVBS亚洲",
+     "u": [
+      "http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8",
+      "http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/TVBS亚洲.png",
+     "num": 304,
+     "gi": 24
+    },
+    {
+     "n": "东森超视",
+     "u": [
+      "http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.xn--rgv465a.top/tvlogo/东森超视.png",
+     "num": 305,
+     "gi": 24
+    },
+    {
+     "n": "星空卫视",
+     "u": [
+      "http://ip1.xiaomidadi.cn:8004/pull/7PXtTuHrH6KsOblC/hls.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/vDwOXvz.png",
+     "num": 306,
+     "gi": 24
+    }
+   ]
+  },
+  {
+   "id": "i_us",
+   "name": "美国",
+   "channels": [
+    {
+     "n": "24 Hour Free Movies",
+     "u": [
+      "https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/iSVnzR1.png",
+     "num": 307,
+     "gi": 25
+    },
+    {
+     "n": "30A Darcizzle Offshore",
+     "u": [
+      "https://30a-tv.com/darcizzle.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/Q4l2uao.png",
+     "num": 308,
+     "gi": 25
+    },
+    {
+     "n": "30A Georgia Hollywood Review",
+     "u": [
+      "https://30a-tv.com/gh.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://images.axios.com/JiG3RuYBwpU_WZFeU6HHjt03FAU=/111x0:1191x1080/320x320/2023/11/09/1699558891265.jpg",
+     "num": 309,
+     "gi": 25
+    },
+    {
+     "n": "30A Golf Kingdom",
+     "u": [
+      "https://30a-tv.com/feeds/vidaa/golf.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/Lv53nh4.png",
+     "num": 310,
+     "gi": 25
+    },
+    {
+     "n": "30A Investment Pitch",
+     "u": [
+      "https://30a-tv.com/feeds/xodglobal/30atv.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/CKCtZo7.png",
+     "num": 311,
+     "gi": 25
+    },
+    {
+     "n": "30A Luxe Life Discovered",
+     "u": [
+      "https://30a-tv.com/feeds/vidaa/luxelife.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://m.media-amazon.com/images/I/51FJ5A0mEyL.jpg",
+     "num": 312,
+     "gi": 25
+    },
+    {
+     "n": "30A Music",
+     "u": [
+      "https://30a-tv.com/music.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/gNWg9tl.png",
+     "num": 313,
+     "gi": 25
+    },
+    {
+     "n": "30A Sidewalks",
+     "u": [
+      "https://30a-tv.com/sidewalks.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/HSdwqZN.png",
+     "num": 314,
+     "gi": 25
+    },
+    {
+     "n": "30A TV Classic Movies",
+     "u": [
+      "https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "",
+     "num": 315,
+     "gi": 25
+    },
+    {
+     "n": "30A Television Channel",
+     "u": [
+      "https://30a-tv.com/feeds/masters/30atv.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTHiYfIB01K44LIBG81aEGAmDuIWw8MA0f2w&s",
+     "num": 316,
+     "gi": 25
+    },
+    {
+     "n": "30A The Beach Show",
+     "u": [
+      "https://30a-tv.com/beachy.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/0j5Aget.png",
+     "num": 317,
+     "gi": 25
+    },
+    {
+     "n": "30A We Love Cars",
+     "u": [
+      "https://30a-tv.com/feeds/vidaa/cars.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxroqfE_hvEApKMQx03sSYXPeEh4ClaF5QSa8XfRwJW_So3vfSN0CjqzxN30H-qEBswqU&usqp=CAU",
+     "num": 318,
+     "gi": 25
+    },
+    {
+     "n": "30ARidiculous电视台",
+     "u": [
+      "https://30a-tv.com/feeds/720p/63.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://30a.media/wp-content/uploads/2023/08/pzaz-30atv-2-230x366-ridiculous.jpg",
+     "num": 319,
+     "gi": 25
+    },
+    {
+     "n": "3ABN English",
+     "u": [
+      "https://3abn.bozztv.com/3abn2/3abn_live/smil:3abn_live.smil/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/16DMxP4.png",
+     "num": 320,
+     "gi": 25
+    },
+    {
+     "n": "3ABN French",
+     "u": [
+      "https://3abn.bozztv.com/3abn2/Fre_live/smil:Fre_live.smil/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/B5gsM7m.png",
+     "num": 321,
+     "gi": 25
+    },
+    {
+     "n": "3ABN Kids",
+     "u": [
+      "https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/z3npqO1.png",
+     "num": 322,
+     "gi": 25
+    },
+    {
+     "n": "3ABN Praise Him Music Network",
+     "u": [
+      "https://3abn.bozztv.com/3abn1/PraiseHim/smil:PraiseHim.smil/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/iBcqT8L.png",
+     "num": 323,
+     "gi": 25
+    },
+    {
+     "n": "3ABN Proclaim! Network",
+     "u": [
+      "https://3abn.bozztv.com/3abn2/Pro_live/smil:Pro_live.smil/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/zUMUNhe.png",
+     "num": 324,
+     "gi": 25
+    }
+   ]
+  },
+  {
+   "id": "i_uk",
+   "name": "英国",
+   "channels": [
+    {
+     "n": "ATN Bangla UK",
+     "u": [
+      "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/vFpjggf.png",
+     "num": 325,
+     "gi": 26
+    },
+    {
+     "n": "Aastha International",
+     "u": [
+      "https://aasthaott.akamaized.net/110923/smil:aasthausa.smil/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/8/86/Aastha_international.png/960px-Aastha_international.png",
+     "num": 326,
+     "gi": 26
+    },
+    {
+     "n": "Aastha UK",
+     "u": [
+      "https://aasthaott.akamaized.net/110923/smil:aasthauk.smil/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/IqgrV92.png",
+     "num": 327,
+     "gi": 26
+    },
+    {
+     "n": "Akaal Channel",
+     "u": [
+      "https://cdn-globecast.akamaized.net/live/eds/akaal_tv/hls1_smart_akaal/akaal_tv.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/K81vNbk.png",
+     "num": 328,
+     "gi": 26
+    },
+    {
+     "n": "AlHiwar电视台",
+     "u": [
+      "https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/UjOxwdd.png",
+     "num": 329,
+     "gi": 26
+    },
+    {
+     "n": "AlbUK电视台",
+     "u": [
+      "http://albuk.dyndns.tv:1935/albuk/albuk.stream/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/TMg4Kxi.png",
+     "num": 330,
+     "gi": 26
+    },
+    {
+     "n": "Animal Planet",
+     "u": [
+      "http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png",
+     "num": 331,
+     "gi": 26
+    }
+   ]
+  },
+  {
+   "id": "i_jp",
+   "name": "日本",
+   "channels": [
+    {
+     "n": "CGNTV Japan",
+     "u": [
+      "https://d2p4mrcwl6ly4.cloudfront.net/out/v1/8d50f69fdbbf411a8d302743e4263716/CGNWebLiveJP.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/5LNZeVq.png",
+     "num": 332,
+     "gi": 27
+    },
+    {
+     "n": "QVC",
+     "u": [
+      "https://d1flvb4iqlercm.cloudfront.net/live/live_1080p_2nd.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/6TWUVrh.png",
+     "num": 333,
+     "gi": 27
+    },
+    {
+     "n": "Sakuranbo电视台",
+     "u": [
+      "https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a8/SAY_logo_1997.svg",
+     "num": 334,
+     "gi": 27
+    },
+    {
+     "n": "Shop Channel",
+     "u": [
+      "https://stream3.shopch.jp/HLS/master.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.shopch.jp/com/images/common/logo_2021.png",
+     "num": 335,
+     "gi": 27
+    },
+    {
+     "n": "TV-U Yamagata",
+     "u": [
+      "https://tv-stream-test.daydreamer-json.cc/stream/1668b5a43560598b385ccf33fd2d5f43/master.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/9yZe76d.png",
+     "num": 336,
+     "gi": 27
+    },
+    {
+     "n": "Weathernews",
+     "u": [
+      "https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/A8uRSTS.png",
+     "num": 337,
+     "gi": 27
+    },
+    {
+     "n": "YTSYamagata电视台",
+     "u": [
+      "https://tv-stream-test.daydreamer-json.cc/stream/407fd00ebd2a059c9cd1ea3fa7156097/master.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/e/ec/YTS2024.svg",
+     "num": 338,
+     "gi": 27
+    }
+   ]
+  },
+  {
+   "id": "i_kr",
+   "name": "韩国",
+   "channels": [
+    {
+     "n": "ABN",
+     "u": [
+      "https://vod2.abn.co.kr/IPHONE/abn.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.abn.co.kr/resources/images/logo.png",
+     "num": 339,
+     "gi": 28
+    },
+    {
+     "n": "Arirang Radio",
+     "u": [
+      "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/dtfiG9k.png",
+     "num": 340,
+     "gi": 28
+    },
+    {
+     "n": "Arirang TV Korea",
+     "u": [
+      "https://amdlive-ch04-ctnd-com.akamaized.net/arirang_4ch/smil:arirang_4ch.smil/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/Asu5pE9.png",
+     "num": 341,
+     "gi": 28
+    },
+    {
+     "n": "BBS TV",
+     "u": [
+      "http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/01UmXRe.png",
+     "num": 342,
+     "gi": 28
+    },
+    {
+     "n": "CJ OnStyle+",
+     "u": [
+      "https://live-ch2.cjonstyle.net/cjosplus/live2/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/OYmOL20.png",
+     "num": 343,
+     "gi": 28
+    },
+    {
+     "n": "FGTV",
+     "u": [
+      "https://fgtvlive.fgtv.com/smil:fgtv.smil/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.ibb.co/crxz0fd/yfgc-hearder-logo.png",
+     "num": 344,
+     "gi": 28
+    },
+    {
+     "n": "GCN",
+     "u": [
+      "http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_1300k.stream/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/yzwtMOC.png",
+     "num": 345,
+     "gi": 28
+    },
+    {
+     "n": "GS My Shop",
+     "u": [
+      "https://gstv-myshop.gsshop.com/myshop_hd/myshop_hd.stream/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/ETPQwui.png",
+     "num": 346,
+     "gi": 28
+    },
+    {
+     "n": "GS Shop",
+     "u": [
+      "https://gstv-gsshop.gsshop.com/gsshop_hd/gsshop_hd.stream/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/F7QDbEy.png",
+     "num": 347,
+     "gi": 28
+    },
+    {
+     "n": "Gongyoung Home Shopping",
+     "u": [
+      "https://etv.publichs.com/live5.stream/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/YL3rpd7.png",
+     "num": 348,
+     "gi": 28
+    },
+    {
+     "n": "HLAM-DTV",
+     "u": [
+      "http://vod.mpmbc.co.kr:1935/live/encoder-tv/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/5oraHc0.png",
+     "num": 349,
+     "gi": 28
+    },
+    {
+     "n": "HLAN-DTV",
+     "u": [
+      "https://stream.chmbc.co.kr/TV/myStream/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/lthyx2P.png",
+     "num": 350,
+     "gi": 28
+    },
+    {
+     "n": "HLAO-DTV",
+     "u": [
+      "https://mbccbp.coreit.co.kr/cj_live/myStream.sdp/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/uR0gScb.png",
+     "num": 351,
+     "gi": 28
+    },
+    {
+     "n": "HLAT-DTV",
+     "u": [
+      "https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/3VSuYsn.png",
+     "num": 352,
+     "gi": 28
+    }
+   ]
+  },
+  {
+   "id": "i_sg",
+   "name": "新加坡",
+   "channels": [
+    {
+     "n": "CNA",
+     "u": [
+      "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/awIDugE.png",
+     "num": 353,
+     "gi": 29
+    },
+    {
+     "n": "CNA Originals",
+     "u": [
+      "https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/CNA_new_logo.svg/500px-CNA_new_logo.svg.png",
+     "num": 354,
+     "gi": 29
+    },
+    {
+     "n": "Cartoonito Asia HD",
+     "u": [
+      "http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png",
+     "num": 355,
+     "gi": 29
+    },
+    {
+     "n": "KCM",
+     "u": [
+      "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/KCM.png",
+     "num": 356,
+     "gi": 29
+    }
+   ]
+  },
+  {
+   "id": "i_th",
+   "name": "泰国",
+   "channels": [
+    {
+     "n": "3HD",
+     "u": [
+      "https://live-us1.thaimomo.com/live-as/ch3hd-3/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/YRiulCU.png",
+     "num": 357,
+     "gi": 30
+    },
+    {
+     "n": "Amarin电视台",
+     "u": [
+      "https://live-us1.thaimomo.com/live-as/chamarin-3/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://static.wikia.nocookie.net/logopedia/images/f/ff/Amarin_TV_2015.svg/revision/latest/scale-to-width-down/512",
+     "num": 358,
+     "gi": 30
+    },
+    {
+     "n": "Baan Baan TV 73",
+     "u": [
+      "https://vdo.plathong.net/live8794/live8794/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/JGLy1Pm.png",
+     "num": 359,
+     "gi": 30
+    },
+    {
+     "n": "Boom",
+     "u": [
+      "https://live-us1.thaimomo.com/live-as/chboomerang-2/chunklist_w135479847.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/a/af/BoomThailand2025.png",
+     "num": 360,
+     "gi": 30
+    },
+    {
+     "n": "Channel 8",
+     "u": [
+      "https://live-us1.thaimomo.com/live-as/cheight-3/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/P3c5jAu.png",
+     "num": 361,
+     "gi": 30
+    },
+    {
+     "n": "DLTV 1",
+     "u": [
+      "https://cdn-live.dltv.ac.th/dltv01.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/nLzdGeX.png",
+     "num": 362,
+     "gi": 30
+    },
+    {
+     "n": "DLTV 10",
+     "u": [
+      "https://cdn-live.dltv.ac.th/dltv10.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/TgN81Zr.png",
+     "num": 363,
+     "gi": 30
+    },
+    {
+     "n": "DLTV 11",
+     "u": [
+      "https://cdn-live.dltv.ac.th/dltv11.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/hFk2b5s.png",
+     "num": 364,
+     "gi": 30
+    },
+    {
+     "n": "DLTV 12",
+     "u": [
+      "https://cdn-live.dltv.ac.th/dltv12.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/ITt6lY7.png",
+     "num": 365,
+     "gi": 30
+    },
+    {
+     "n": "DLTV 13",
+     "u": [
+      "https://cdn-live.dltv.ac.th/dltv13.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/asB5w3v.png",
+     "num": 366,
+     "gi": 30
+    },
+    {
+     "n": "DLTV 14",
+     "u": [
+      "https://cdn-live.dltv.ac.th/dltv14.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/HOjZRNS.png",
+     "num": 367,
+     "gi": 30
+    },
+    {
+     "n": "DLTV 15",
+     "u": [
+      "https://cdn-live.dltv.ac.th/dltv15.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/onJi2b6.png",
+     "num": 368,
+     "gi": 30
+    },
+    {
+     "n": "DLTV 2",
+     "u": [
+      "https://cdn-live.dltv.ac.th/dltv02.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/lDBSTfE.png",
+     "num": 369,
+     "gi": 30
+    },
+    {
+     "n": "DLTV 3",
+     "u": [
+      "https://cdn-live.dltv.ac.th/dltv03.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/wmrxerm.png",
+     "num": 370,
+     "gi": 30
+    },
+    {
+     "n": "DLTV 4",
+     "u": [
+      "https://cdn-live.dltv.ac.th/dltv04.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/WkpoQhU.png",
+     "num": 371,
+     "gi": 30
+    },
+    {
+     "n": "DLTV 5",
+     "u": [
+      "https://cdn-live.dltv.ac.th/dltv05.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/J1E89jX.png",
+     "num": 372,
+     "gi": 30
+    },
+    {
+     "n": "DLTV 6",
+     "u": [
+      "https://cdn-live.dltv.ac.th/dltv06.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/qeIHWC0.png",
+     "num": 373,
+     "gi": 30
+    },
+    {
+     "n": "DLTV 7",
+     "u": [
+      "https://cdn-live.dltv.ac.th/dltv07.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/OjYwMe3.png",
+     "num": 374,
+     "gi": 30
+    },
+    {
+     "n": "DLTV 8",
+     "u": [
+      "https://cdn-live.dltv.ac.th/dltv08.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/xIwn5Ha.png",
+     "num": 375,
+     "gi": 30
+    },
+    {
+     "n": "DLTV 9",
+     "u": [
+      "https://cdn-live.dltv.ac.th/dltv09.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/yPeSAry.png",
+     "num": 376,
+     "gi": 30
+    }
+   ]
+  },
+  {
+   "id": "i_vn",
+   "name": "越南",
+   "channels": [
+    {
+     "n": "Can Tho TV 3",
+     "u": [
+      "https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct3/v0/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.ibb.co/d4G2PD9s/cantho3-2025.png",
+     "num": 377,
+     "gi": 31
+    },
+    {
+     "n": "CanTho电视台",
+     "u": [
+      "https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct1/v0/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.ibb.co/MDhNH26J/cantho1-2025.png",
+     "num": 378,
+     "gi": 31
+    },
+    {
+     "n": "Da Nang TV 1",
+     "u": [
+      "https://live.mediatech.vn/live/285b59a111d76974225a8e3004bfc31a509/chunklist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/EOMuO1z.png",
+     "num": 379,
+     "gi": 31
+    },
+    {
+     "n": "DakLak电视台",
+     "u": [
+      "https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/chunklist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/gFfZvTW.png",
+     "num": 380,
+     "gi": 31
+    },
+    {
+     "n": "DienBien电视台",
+     "u": [
+      "https://stream.langsontv.vn/live/2855dfeccb7f49a41a2b0441b3bfeda413c/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/u308o8q.png",
+     "num": 381,
+     "gi": 31
+    }
+   ]
+  },
+  {
+   "id": "i_id",
+   "name": "印度尼西亚",
+   "channels": [
+    {
+     "n": "Ahsan电视台",
+     "u": [
+      "https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/dZdUbYd.png",
+     "num": 382,
+     "gi": 32
+    },
+    {
+     "n": "Angel TV Indonesia",
+     "u": [
+      "https://janya-digimix.akamaized.net/vglive-sk-234616/indonesia/ngrp:angelindonesia_all/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/qKLEGU7.png",
+     "num": 383,
+     "gi": 32
+    },
+    {
+     "n": "BRTV",
+     "u": [
+      "https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/id/1/1f/Logo_BRTV.png",
+     "num": 384,
+     "gi": 32
+    },
+    {
+     "n": "Balikpapan电视台",
+     "u": [
+      "http://122.248.43.242:1935/BALIKPAPANTV/_definst_/myStream/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/P3whqna.png",
+     "num": 385,
+     "gi": 32
+    },
+    {
+     "n": "Bandung电视台",
+     "u": [
+      "http://202.150.153.254:65500/bandungtvWEBSITE.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.postimg.cc/JzqSzcj9/200px-Logo-bdg-tv-2016.png",
+     "num": 386,
+     "gi": 32
+    },
+    {
+     "n": "Banten电视台",
+     "u": [
+      "https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/tbtF40p.png",
+     "num": 387,
+     "gi": 32
+    },
+    {
+     "n": "Batam电视台",
+     "u": [
+      "http://122.248.43.242:1935/BATAMTV/_definst_/myStream/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/lo7YXnW.png",
+     "num": 388,
+     "gi": 32
+    },
+    {
+     "n": "Bungo电视台",
+     "u": [
+      "https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/OrCrtDA.png",
+     "num": 389,
+     "gi": 32
+    },
+    {
+     "n": "CNBC Indonesia",
+     "u": [
+      "https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/CNBC_Indonesia_2025.svg/960px-CNBC_Indonesia_2025.svg.png",
+     "num": 390,
+     "gi": 32
+    },
+    {
+     "n": "CNN Indonesia",
+     "u": [
+      "https://video.detik.com/livecnn/smil:cnntv/chunklist_w268557525_b384000_sleng.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/l0JyOrm.png",
+     "num": 391,
+     "gi": 32
+    },
+    {
+     "n": "Caruban电视台",
+     "u": [
+      "https://stream.carubantv.id/hls/0/stream.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3a/CarubanTV%28Low-res%29.png",
+     "num": 392,
+     "gi": 32
+    }
+   ]
+  },
+  {
+   "id": "i_ph",
+   "name": "菲律宾",
+   "channels": [
+    {
+     "n": "AbanteNews电视台",
+     "u": [
+      "https://amg19223-amg19223c12-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c12-amgplt0352/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/1h0XQlb.png",
+     "num": 393,
+     "gi": 33
+    },
+    {
+     "n": "Bilyonaryo新闻频道",
+     "u": [
+      "https://amg19223-amg19223c11-amgplt0352.playout.now3.amagi.tv/playlist/amg19223-amg19223c11-amgplt0352/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/iTH9Z0j.png",
+     "num": 394,
+     "gi": 33
+    },
+    {
+     "n": "CCTN 47",
+     "u": [
+      "http://122.55.252.134:8443/live/bba5b536faeacb9b56a3239f1ee8e3b3/1.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/IFpAmvW.png",
+     "num": 395,
+     "gi": 33
+    },
+    {
+     "n": "Cinema One Global",
+     "u": [
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/zN8mfDR.png",
+     "num": 396,
+     "gi": 33
+    },
+    {
+     "n": "INC Radio",
+     "u": [
+      "https://stream-243529.castr.net/6842a712b68c56f675d988f1/live_b60a96e056fc11f084c05f5d0649296b/rewind-1800.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/y2Nrr68.png",
+     "num": 397,
+     "gi": 33
+    },
+    {
+     "n": "INC电视台",
+     "u": [
+      "https://stream-243529.castr.net/6842a712b68c56f675d988f1/live_f5ac22b0566511f0805217b960326aaa/rewind-1800.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/iC11uWK.png",
+     "num": 398,
+     "gi": 33
+    },
+    {
+     "n": "INTRAVEL",
+     "u": [
+      "https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Intravel.png",
+     "num": 399,
+     "gi": 33
+    },
+    {
+     "n": "SMNI",
+     "u": [
+      "https://stream.kdlc.click/hls/0/stream.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/9QhVnqY.jpg",
+     "num": 400,
+     "gi": 33
+    }
+   ]
+  },
+  {
+   "id": "i_in",
+   "name": "印度",
+   "channels": [
+    {
+     "n": "10电视台",
+     "u": [
+      "https://mumbai-edge.smartplaytv.in/10TV/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_10TV/images/LOGO_HD/image.png",
+     "num": 401,
+     "gi": 34
+    },
+    {
+     "n": "4TV News",
+     "u": [
+      "https://cdn.pishow.tv/ott/live/1007/master.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/4_TV.png",
+     "num": 402,
+     "gi": 34
+    },
+    {
+     "n": "7X Music",
+     "u": [
+      "https://7xshreeshyam.akamaized.net/7XPunjabi/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/7X_Music.png",
+     "num": 403,
+     "gi": 34
+    },
+    {
+     "n": "99TV",
+     "u": [
+      "https://cdn.pishow.tv/ott/live/1211/master.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/dZA4gel.png",
+     "num": 404,
+     "gi": 34
+    },
+    {
+     "n": "ABN TV India",
+     "u": [
+      "https://mediaserver.abnvideos.com/streams/abntvindia.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/VcZn60X.png",
+     "num": 405,
+     "gi": 34
+    },
+    {
+     "n": "ABP Ananda",
+     "u": [
+      "https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://dtil.tmsimg.com/assets/s142518_ld_h15_aa.png?lock=720x540",
+     "num": 406,
+     "gi": 34
+    },
+    {
+     "n": "ABP Asmita",
+     "u": [
+      "https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/asmita-livetv/master.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/ABP_Asmita_logo.svg/500px-ABP_Asmita_logo.svg.png",
+     "num": 407,
+     "gi": 34
+    },
+    {
+     "n": "ABP Ganga",
+     "u": [
+      "https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ganga-livetv/master.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/ABP_Ganga.svg/500px-ABP_Ganga.svg.png",
+     "num": 408,
+     "gi": 34
+    },
+    {
+     "n": "ABP Majha",
+     "u": [
+      "https://cdn.pishow.tv/ott/live/471/master.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://dtil.tmsimg.com/assets/s142521_ld_h15_aa.png?lock=720x540",
+     "num": 409,
+     "gi": 34
+    },
+    {
+     "n": "ABP News",
+     "u": [
+      "https://abpmitv.akamaized.net/hls/live/2042842/abpnews/master.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://dtil.tmsimg.com/assets/s158138_ld_h15_aa.png?lock=720x540",
+     "num": 410,
+     "gi": 34
+    },
+    {
+     "n": "ABP Sanjha",
+     "u": [
+      "https://fta.ektv.in/live/641/master.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ABP_Sanjha.png",
+     "num": 411,
+     "gi": 34
+    },
+    {
+     "n": "AJ Net News",
+     "u": [
+      "http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/DT9VB1Q.png",
+     "num": 412,
+     "gi": 34
+    },
+    {
+     "n": "APN",
+     "u": [
+      "https://d1msejlow1t3l4.cloudfront.net/fta/apnnews/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/APN.png",
+     "num": 413,
+     "gi": 34
+    },
+    {
+     "n": "Aadinath电视台",
+     "u": [
+      "https://cdn.pishow.tv/ott/live/252/master.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_AADINATH_TV/images/LOGO_HD/image.png",
+     "num": 414,
+     "gi": 34
+    },
+    {
+     "n": "Aaj Tak HD",
+     "u": [
+      "https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_AAJ_TAK/images/LOGO_HD/image.png",
+     "num": 415,
+     "gi": 34
+    },
+    {
+     "n": "Aakaash Aath",
+     "u": [
+      "https://cdn.pishow.tv/ott/live/969/master.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://dtil.tmsimg.com/assets/s142510_ld_h15_ab.png?lock=720x540",
+     "num": 416,
+     "gi": 34
+    }
+   ]
+  },
+  {
+   "id": "i_ru",
+   "name": "俄罗斯",
+   "channels": [
+    {
+     "n": "3ABN Russia",
+     "u": [
+      "https://hls.tv.3angels.ru/stream.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/4fhBbam.png",
+     "num": 417,
+     "gi": 35
+    },
+    {
+     "n": "AIST电视台",
+     "u": [
+      "http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/bcw0s4V.png",
+     "num": 418,
+     "gi": 35
+    },
+    {
+     "n": "ART",
+     "u": [
+      "http://89.104.114.24:8080/art/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://optim.tildacdn.com/tild3134-3836-4338-a138-666666653363/-/format/webp/__.png.webp",
+     "num": 419,
+     "gi": 35
+    },
+    {
+     "n": "Afontovo",
+     "u": [
+      "https://stream.afontovo.ru/hd.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/StFfPaI.png",
+     "num": 420,
+     "gi": 35
+    },
+    {
+     "n": "Angel TV Russian",
+     "u": [
+      "https://janya-digimix.akamaized.net/vglive-sk-955415/russia/ngrp:angelrussia_all/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/qKLEGU7.png",
+     "num": 421,
+     "gi": 35
+    },
+    {
+     "n": "Aris 24",
+     "u": [
+      "http://serv25.vintera.tv:8081/test/aris/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/CTFVEAb.png",
+     "num": 422,
+     "gi": 35
+    },
+    {
+     "n": "Avto24",
+     "u": [
+      "http://185.121.1.163:8083/Avto24/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/GXSXmN2.png",
+     "num": 423,
+     "gi": 35
+    }
+   ]
+  },
+  {
+   "id": "i_de",
+   "name": "德国",
+   "channels": [
+    {
+     "n": "3sat",
+     "u": [
+      "https://dash4.antik.sk/live/test_drei_sat_tizen/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/3sat_2019.svg/960px-3sat_2019.svg.png",
+     "num": 424,
+     "gi": 36
+    },
+    {
+     "n": "ARD-alpha",
+     "u": [
+      "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png",
+     "num": 425,
+     "gi": 36
+    },
+    {
+     "n": "ARD-alpha HD",
+     "u": [
+      "https://mcdn.br.de/br/fs/ard_alpha/hls/de/master540p1600.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/ARD_alpha.svg/960px-ARD_alpha.svg.png",
+     "num": 426,
+     "gi": 36
+    },
+    {
+     "n": "Alex Berlin",
+     "u": [
+      "https://alex-stream.rosebud-media.de/bounce/alexlivetv50.smil/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/eTmHk4e.png",
+     "num": 427,
+     "gi": 36
+    },
+    {
+     "n": "Allgau电视台",
+     "u": [
+      "https://stream01.welocal.stream/stream/fhd-allgaeutv_25679/ngrp:stream_all/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Allg%C3%A4u_TV_Logo_%282021%29.svg/960px-Allg%C3%A4u_TV_Logo_%282021%29.svg.png",
+     "num": 428,
+     "gi": 36
+    },
+    {
+     "n": "Augsburg电视台",
+     "u": [
+      "https://stream02.welocal.stream/stream/fhd-augsburgtv_104951/ngrp:stream_all/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/27AKMUL.png",
+     "num": 429,
+     "gi": 36
+    },
+    {
+     "n": "BLKRegional电视台",
+     "u": [
+      "https://58bd5b7a98e04.streamlock.net/medienasa-live/_definst_/mp4:BLKonline_high/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/JLgnPG1.png",
+     "num": 430,
+     "gi": 36
+    },
+    {
+     "n": "BR Fernsehen",
+     "u": [
+      "https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Logo_Bayerischer_Rundfunk_2024.svg/960px-Logo_Bayerischer_Rundfunk_2024.svg.png",
+     "num": 431,
+     "gi": 36
+    },
+    {
+     "n": "BR Fernsehen Sud",
+     "u": [
+      "https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Logo_Bayerischer_Rundfunk_2024.svg/960px-Logo_Bayerischer_Rundfunk_2024.svg.png",
+     "num": 432,
+     "gi": 36
+    },
+    {
+     "n": "Bibel TV Impuls",
+     "u": [
+      "https://bibeltv02.iptv-playoutcenter.de/bibeltv02/bibeltv02.stream_1/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/k4tbW3W.png",
+     "num": 433,
+     "gi": 36
+    }
+   ]
+  },
+  {
+   "id": "i_fr",
+   "name": "法国",
+   "channels": [
+    {
+     "n": "Africa 24",
+     "u": [
+      "https://africa24.vedge.infomaniak.com/livecast/ik:africa24/manifest.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://africa24tv.com/wp-content/uploads/2021/09/logo.png",
+     "num": 434,
+     "gi": 37
+    },
+    {
+     "n": "Africa 24 English",
+     "u": [
+      "https://edge20.vedge.infomaniak.com/livecast/ik:africa24english/manifest.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://africa24tv.com/wp-content/uploads/2023/12/logo-Africa24TVEnglish.png",
+     "num": 435,
+     "gi": 37
+    },
+    {
+     "n": "Africa 24 Sport",
+     "u": [
+      "https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i0.wp.com/africa24tv.com/wp-content/uploads/2023/12/LOGO-AFRICASPORT-4-HD-sans-fond.png?fit=512%2C107&ssl=1",
+     "num": 436,
+     "gi": 37
+    },
+    {
+     "n": "Alped'Huez电视台",
+     "u": [
+      "https://edge13.vedge.infomaniak.com/livecast/ik:adhtv/manifest.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/090tCQ5.png",
+     "num": 437,
+     "gi": 37
+    },
+    {
+     "n": "Antenne Reunion",
+     "u": [
+      "https://live-antenne-reunion.zeop.tv/live/c3eds/antreunihd/hls_fta/antreunihd.m3u8?location=ZEOP01"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/EPIMMaB.png",
+     "num": 438,
+     "gi": 37
+    },
+    {
+     "n": "Berbere电视台",
+     "u": [
+      "http://edge02.cdn.omxx.net/live/fr/fr/unit/berbere_tv/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/Uc2PAmL.png",
+     "num": 439,
+     "gi": 37
+    }
+   ]
+  },
+  {
+   "id": "i_it",
+   "name": "意大利",
+   "channels": [
+    {
+     "n": "111电视台",
+     "u": [
+      "https://5db313b643fd8.streamlock.net/111/111/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/kVREx1Q.png",
+     "num": 440,
+     "gi": 38
+    },
+    {
+     "n": "12 TV Parma",
+     "u": [
+      "https://5929b138b139d.streamlock.net/12TVParma/livestream/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/mBYxWOg.png",
+     "num": 441,
+     "gi": 38
+    },
+    {
+     "n": "50 Canale",
+     "u": [
+      "https://load-balancer.azotosolutions.com/cdnedge37/canale50/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/D3OTRzf.png",
+     "num": 442,
+     "gi": 38
+    },
+    {
+     "n": "51Radio电视台",
+     "u": [
+      "http://wms.shared.streamshow.it/canale51/canale51/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.51news.it/images/loghi/logo_tv_radio_51news.png",
+     "num": 443,
+     "gi": 38
+    },
+    {
+     "n": "7 RadioVisione",
+     "u": [
+      "https://stream10.xdevel.com/video1s976543-1932/stream/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://radio7note.com/img/favicon/android-icon-192x192.png",
+     "num": 444,
+     "gi": 38
+    },
+    {
+     "n": "70-80电视台",
+     "u": [
+      "https://585b674743bbb.streamlock.net/9050/9050/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/y4kNV3Q.png",
+     "num": 445,
+     "gi": 38
+    },
+    {
+     "n": "A2i电视台",
+     "u": [
+      "https://stream.sen-gt.com/A2itv/myStream/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/YlDFir7.jpg",
+     "num": 446,
+     "gi": 38
+    },
+    {
+     "n": "ACI Sport TV SD",
+     "u": [
+      "https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/U8cHMOt.png",
+     "num": 447,
+     "gi": 38
+    },
+    {
+     "n": "AltoAdige电视台",
+     "u": [
+      "https://5f204aff97bee.streamlock.net/AltoAdigeTV/livestream/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/yt7JJrn.png",
+     "num": 448,
+     "gi": 38
+    },
+    {
+     "n": "Antenna Sicilia",
+     "u": [
+      "https://antennasicilialive.cdn.netrw.it/antennasicilialive/hls/ccr/antennasicilia/master.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Antennasicilia.png",
+     "num": 449,
+     "gi": 38
+    },
+    {
+     "n": "Antenna2电视台",
+     "u": [
+      "https://58f12ffd2447a.streamlock.net/Antenna2/livestream/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/kNrzk3X.png",
+     "num": 450,
+     "gi": 38
+    },
+    {
+     "n": "Aurora Arte",
+     "u": [
+      "https://59d7d6f47d7fc.streamlock.net/auroraarte/auroraarte/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/Y1Yq3iV.png",
+     "num": 451,
+     "gi": 38
+    },
+    {
+     "n": "Azzurra电视台",
+     "u": [
+      "https://ed05.top-ix.org/avtvlive/azzurra/streaming/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/qWIZNEc.png",
+     "num": 452,
+     "gi": 38
+    },
+    {
+     "n": "BeJoy.kids",
+     "u": [
+      "https://stream.paroledivita.org/bejoy.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://bejoy.kids/wp-content/uploads/2025/09/Logo_Bejoy.png",
+     "num": 453,
+     "gi": 38
+    },
+    {
+     "n": "Bergamo电视台",
+     "u": [
+      "https://db142859fd5541b09de25d6507f1f2d3.msvdn.net/live/S17501676/oIxAsgEEA46M/playlist_dvr.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/Np3RaKv.png",
+     "num": 454,
+     "gi": 38
+    },
+    {
+     "n": "Bike Channel HD",
+     "u": [
+      "https://018e1901ad234f04ae16388eda6778e5.msvdn.net/live/S94763187/reFXDHQfBndw/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/WrNxg2k.png",
+     "num": 455,
+     "gi": 38
+    },
+    {
+     "n": "Boing (Italy) HD",
+     "u": [
+      "https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDM5MjgwMDExMiJ9.0RWQ0yZrauU0cHSnbpBYhgyRPeq1Lyw6nOn_fo7_cg0/playlist-hls.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/rabKj9i.png",
+     "num": 456,
+     "gi": 38
+    },
+    {
+     "n": "Bom Channel",
+     "u": [
+      "https://5f22d76e220e1.streamlock.net/canale6/canale6/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://bomchannel.it/wp-content/uploads/2025/02/Tavola-disegno-1-768x432.png",
+     "num": 457,
+     "gi": 38
+    }
+   ]
+  },
+  {
+   "id": "i_es",
+   "name": "西班牙",
+   "channels": [
+    {
+     "n": "28 Kanala Tolosa",
+     "u": [
+      "https://streaming.28kanala.eus/hls/z.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/DyvK28q.png",
+     "num": 458,
+     "gi": 39
+    },
+    {
+     "n": "3Cat Cameres del temps",
+     "u": [
+      "https://directes-tv-int.3catdirectes.cat/live-content/beauties-hls/master.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/zXy2kbe.png",
+     "num": 459,
+     "gi": 39
+    },
+    {
+     "n": "3Cat Plats bruts",
+     "u": [
+      "https://fast-tailor.3catdirectes.cat/v1/channel/ccma-channel2/hls.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/49ZENis.png",
+     "num": 460,
+     "gi": 39
+    },
+    {
+     "n": "3CatInfo",
+     "u": [
+      "https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/master.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/3CatInfo_logo.svg/960px-3CatInfo_logo.svg.png",
+     "num": 461,
+     "gi": 39
+    },
+    {
+     "n": "7TV",
+     "u": [
+      "https://especial7tv.gestec-video.com/hls/regional.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/rnzMR9R.png",
+     "num": 462,
+     "gi": 39
+    },
+    {
+     "n": "7TV Bahia",
+     "u": [
+      "https://streaming004.gestec-video.com/hls/7TVCADIZ.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/rnzMR9R.png",
+     "num": 463,
+     "gi": 39
+    },
+    {
+     "n": "7TV Cordoba",
+     "u": [
+      "https://streaming004.gestec-video.com/hls/7TVCORDOBA.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/rnzMR9R.png",
+     "num": 464,
+     "gi": 39
+    },
+    {
+     "n": "7TV Costa Noroeste",
+     "u": [
+      "https://streaming004.gestec-video.com/hls/7TVROTA.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/rnzMR9R.png",
+     "num": 465,
+     "gi": 39
+    },
+    {
+     "n": "7TV Jaen",
+     "u": [
+      "https://streaming004.gestec-video.com/hls/7TVJAEN.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/rnzMR9R.png",
+     "num": 466,
+     "gi": 39
+    },
+    {
+     "n": "7TV Jerez",
+     "u": [
+      "https://streaming004.gestec-video.com/hls/7TVJEREZ.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/rnzMR9R.png",
+     "num": 467,
+     "gi": 39
+    },
+    {
+     "n": "7TV Sevilla",
+     "u": [
+      "https://especial7tv.gestec-video.com/hls/7TVSEVILLA.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/rnzMR9R.png",
+     "num": 468,
+     "gi": 39
+    },
+    {
+     "n": "7TV Sierra",
+     "u": [
+      "https://streaming004.gestec-video.com/hls/7TVARCOS.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/rnzMR9R.png",
+     "num": 469,
+     "gi": 39
+    },
+    {
+     "n": "8LaMarina电视台",
+     "u": [
+      "https://streaming005.gestec-video.com/hls/canal24.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/BTJvvBK.png",
+     "num": 470,
+     "gi": 39
+    },
+    {
+     "n": "A Punt",
+     "u": [
+      "https://fastly.live.brightcove.com/1846756479408303045/eu-central-1/6057955885001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZWFxNWh4LmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTg4NTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1ODg1MDAxIl0sImp0aSI6IjE4NDY3NTY0Nzk0MDgzMDMwNDUifQ.o6wb_VA-TVxl3ERgr7FKLlaTjY7smErmsf73QAydySE/playlist-hls-dvr.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Logotip_d%27%C3%80_Punt_%282017-%29.svg/960px-Logotip_d%27%C3%80_Punt_%282017-%29.svg.png",
+     "num": 471,
+     "gi": 39
+    },
+    {
+     "n": "AMC Break",
+     "u": [
+      "http://edge02.cdn.omxx.net/live/es/es/unit/blaze/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.svg/revision/latest/scale-to-width-down/512",
+     "num": 472,
+     "gi": 39
+    },
+    {
+     "n": "AMC Europe Spain",
+     "u": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/amc_hd/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",
+     "num": 473,
+     "gi": 39
+    }
+   ]
+  },
+  {
+   "id": "i_pt",
+   "name": "葡萄牙",
+   "channels": [
+    {
+     "n": "ADB电视台",
+     "u": [
+      "https://live-tv.waytv.pt/adbtv/adbtv/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.ibb.co/HGfTJwt/ADBTV.jpg",
+     "num": 474,
+     "gi": 40
+    },
+    {
+     "n": "ARTV",
+     "u": [
+      "https://playout172.livextend.cloud/liveiframe/_definst_/liveartvabr/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/y00t9hr.png",
+     "num": 475,
+     "gi": 40
+    },
+    {
+     "n": "AXN Movies",
+     "u": [
+      "http://50.7.120.34:8080/AXN_BLACK/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/tJQckal.png",
+     "num": 476,
+     "gi": 40
+    },
+    {
+     "n": "Kuriakos Kids",
+     "u": [
+      "https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/SRX6EPY.png",
+     "num": 477,
+     "gi": 40
+    },
+    {
+     "n": "Kuriakos Music",
+     "u": [
+      "http://195.23.211.179:1935/kmusic/smil:kmusic.smil/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/Zl40NYi.jpg",
+     "num": 478,
+     "gi": 40
+    },
+    {
+     "n": "Kuriakos电视台",
+     "u": [
+      "https://w1.manasat.com/ktv/smil:ktv.smil/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/xdAW0D5.png",
+     "num": 479,
+     "gi": 40
+    },
+    {
+     "n": "MCM Top",
+     "u": [
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/EVtWQLd.png",
+     "num": 480,
+     "gi": 40
+    },
+    {
+     "n": "Mana Church Online",
+     "u": [
+      "https://w2.manasat.com/church-online/smil:church-online.smil/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/FRDJSim.png",
+     "num": 481,
+     "gi": 40
+    },
+    {
+     "n": "Mana Cirkev Online",
+     "u": [
+      "https://w2.manasat.com/cirkev-online/smil:cirkev-online.smil/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/tYhXeRq.png",
+     "num": 482,
+     "gi": 40
+    },
+    {
+     "n": "Mana Eglise Online",
+     "u": [
+      "https://w2.manasat.com/eglise-online/smil:eglise-online.smil/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/xQYly8O.png",
+     "num": 483,
+     "gi": 40
+    },
+    {
+     "n": "Mana Iglesia Online",
+     "u": [
+      "https://w2.manasat.com/iglesia-online/smil:iglesia-online.smil/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/0IUvfcJ.png",
+     "num": 484,
+     "gi": 40
+    },
+    {
+     "n": "Mana Igreja Online",
+     "u": [
+      "https://w1.manasat.com/igrejaonline/smil:igrejaonline.smil/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/0IUvfcJ.png",
+     "num": 485,
+     "gi": 40
+    },
+    {
+     "n": "Mana Tserkov' Onlayn",
+     "u": [
+      "https://w2.manasat.com/tserkov-online/smil:tserkov-online.smil/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/PruXLqS.png",
+     "num": 486,
+     "gi": 40
+    },
+    {
+     "n": "ON FM",
+     "u": [
+      "https://5ce9406b73c33.streamlock.net/ONFM/livestream/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://onfmwordpressfiles.ams3.digitaloceanspaces.com/wp-content/uploads/2023/03/17130121/logo-on-fm.png",
+     "num": 487,
+     "gi": 40
+    },
+    {
+     "n": "RFPtv",
+     "u": [
+      "https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/I60nQuR.png",
+     "num": 488,
+     "gi": 40
+    }
+   ]
+  },
+  {
+   "id": "i_nl",
+   "name": "荷兰",
+   "channels": [
+    {
+     "n": "1AlmereTV",
+     "u": [
+      "https://d3472rjicrodic.cloudfront.net/nlpo/clr-nlpo/709d5260/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/XfkbTrU.png",
+     "num": 489,
+     "gi": 41
+    },
+    {
+     "n": "1Twente电视台",
+     "u": [
+      "https://ms7.mx-cd.net/dtv-11/198-989148/1Twente_TV.smil/chunklist_w954512639_b4292608_slNLD.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/ftiuNK3.png",
+     "num": 490,
+     "gi": 41
+    },
+    {
+     "n": "360TuneBox",
+     "u": [
+      "https://dash3.antik.sk/live/test_360_tunebox_medium_atk/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/1Fyezng.png",
+     "num": 491,
+     "gi": 41
+    },
+    {
+     "n": "A1电视台",
+     "u": [
+      "https://stream.a1mediagroep.nl/hls/a1tv.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/JZ1oTM2.png",
+     "num": 492,
+     "gi": 41
+    },
+    {
+     "n": "Altena电视台",
+     "u": [
+      "https://dnx1f4sl30ba2.cloudfront.net/nlpo/clr-nlpo/altenatv/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/0wblu0I.png",
+     "num": 493,
+     "gi": 41
+    },
+    {
+     "n": "BEATTV",
+     "u": [
+      "https://tv.beatfm.nl/live.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/egK33Dj.png",
+     "num": 494,
+     "gi": 41
+    },
+    {
+     "n": "BNR Nieuwsradio",
+     "u": [
+      "https://bnr-cache-cdp.triple-it.nl/studio/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/d0KLwkj.png",
+     "num": 495,
+     "gi": 41
+    },
+    {
+     "n": "BR6电视台",
+     "u": [
+      "https://58c04fb1d143f.streamlock.net/slob/slob/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/NKtAiXu.png",
+     "num": 496,
+     "gi": 41
+    },
+    {
+     "n": "BabyTV Netherlands",
+     "u": [
+      "http://edge02.cdn.omxx.net/live/nl/nl/unit/baby_tv/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/4BDJ5FT.png",
+     "num": 497,
+     "gi": 41
+    },
+    {
+     "n": "Dance Television",
+     "u": [
+      "https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://pbs.twimg.com/profile_images/1268129322730127364/OJlQBZpS_400x400.jpg",
+     "num": 498,
+     "gi": 41
+    },
+    {
+     "n": "Dit is Helmond",
+     "u": [
+      "http://ms2.mx-cd.net/tv/Omroep_Helmond.smil/chunklist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/fGAaBAs.png",
+     "num": 499,
+     "gi": 41
+    },
+    {
+     "n": "FeelGood电视台",
+     "u": [
+      "https://58c04fb1d143f.streamlock.net/feel_good_radio_1/feel_good_radio_1/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/qvs1BKr.png",
+     "num": 500,
+     "gi": 41
+    },
+    {
+     "n": "Gigant FM",
+     "u": [
+      "https://video.uitzending.tv:19360/gigantfm/gigantfm.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/LwEHfjD.png",
+     "num": 501,
+     "gi": 41
+    },
+    {
+     "n": "Haarlem105电视台",
+     "u": [
+      "https://d2qm50imcbcfqx.cloudfront.net/nlpo/clr-nlpo/haarlem105/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/xyOVVZ0.png",
+     "num": 502,
+     "gi": 41
+    },
+    {
+     "n": "Horse&Country电视台",
+     "u": [
+      "https://hnc-free-viewlift.amagi.tv/HNC_AUSTRALIA.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/1x6zYZr.png",
+     "num": 503,
+     "gi": 41
+    },
+    {
+     "n": "InTrouble",
+     "u": [
+      "https://amg00861-amg00861c6-stirr-us-8229.playouts.now.amagi.tv/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/a40chFI.png",
+     "num": 504,
+     "gi": 41
+    },
+    {
+     "n": "InWonder",
+     "u": [
+      "https://amg00861-terninternation-inwonder-samsungau-1k63k.amagi.tv/playlist/amg00861-terninternation-inwonder-samsungau/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://cdn.uc.assets.prezly.com/f12e798d-6da4-46e1-8ec5-e391d6762659/InWonder_portrait-purple.png",
+     "num": 505,
+     "gi": 41
+    },
+    {
+     "n": "Jin电视台",
+     "u": [
+      "https://live.jintv.org/medialive/jintv.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/37ajg2j.png",
+     "num": 506,
+     "gi": 41
+    }
+   ]
+  },
+  {
+   "id": "i_ca",
+   "name": "加拿大",
+   "channels": [
+    {
+     "n": "3ABN Canada",
+     "u": [
+      "https://3abn.bozztv.com/3abncanada/3ABN/master.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/U99CsEc.png",
+     "num": 507,
+     "gi": 42
+    },
+    {
+     "n": "5AAB电视台",
+     "u": [
+      "http://158.69.124.9:1935/5aabtv/5aabtv/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/jrGrfof.png",
+     "num": 508,
+     "gi": 42
+    },
+    {
+     "n": "A&E",
+     "u": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/a_and_e/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/A%26E_Network_logo.svg/960px-A%26E_Network_logo.svg.png",
+     "num": 509,
+     "gi": 42
+    },
+    {
+     "n": "American Heroes Channel",
+     "u": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/american_heroes_channel_hd/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/American_Heroes_Channel_logo.svg/960px-American_Heroes_Channel_logo.svg.png",
+     "num": 510,
+     "gi": 42
+    },
+    {
+     "n": "Azan电视台",
+     "u": [
+      "https://dbcanada.sonarbanglatv.com/azantv/atv/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/JlqS6I4.jpeg",
+     "num": 511,
+     "gi": 42
+    },
+    {
+     "n": "BET",
+     "u": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/bet_hd/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/copIbc9.png",
+     "num": 512,
+     "gi": 42
+    },
+    {
+     "n": "Big Ten Network",
+     "u": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/big_ten_network/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png",
+     "num": 513,
+     "gi": 42
+    },
+    {
+     "n": "Bravo",
+     "u": [
+      "http://edge02.cdn.omxx.net/live/en/us/unit/bravo/index.m3u8",
+      "http://41.205.93.154/BRAVO/index.m3u8"
+     ],
+     "ty": [
+      "h",
+      "h"
+     ],
+     "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Bravo_2024.svg/960px-Bravo_2024.svg.png",
+     "num": 514,
+     "gi": 42
+    }
+   ]
+  },
+  {
+   "id": "i_au",
+   "name": "澳大利亚",
+   "channels": [
+    {
+     "n": "ABC News",
+     "u": [
+      "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/BrW7gk8.png",
+     "num": 515,
+     "gi": 43
+    },
+    {
+     "n": "Angel TV Australia",
+     "u": [
+      "https://janya-digimix.akamaized.net/vglive-sk-310787/australia/ngrp:angelaustralia_all/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/qKLEGU7.png",
+     "num": 516,
+     "gi": 43
+    },
+    {
+     "n": "C31 Melbourne",
+     "u": [
+      "https://d1k6kax80wecy5.cloudfront.net/RLnAKY/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/Ge1EutY.png",
+     "num": 517,
+     "gi": 43
+    },
+    {
+     "n": "Channel 44",
+     "u": [
+      "https://d1k6kax80wecy5.cloudfront.net/WFqZJc/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/P2wUGh9.png",
+     "num": 518,
+     "gi": 43
+    }
+   ]
+  },
+  {
+   "id": "i_br",
+   "name": "巴西",
+   "channels": [
+    {
+     "n": "+MaisUm",
+     "u": [
+      "https://stream.ichibansys.com:3230/hybrid/play.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.ibb.co/ZRDvqJcf/Logo-Mais-Um-original-sem-fundo.png",
+     "num": 519,
+     "gi": 44
+    },
+    {
+     "n": "AWTV",
+     "u": [
+      "https://awtv.nuvemplay.live/hls/stream.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/2tdMyef.png",
+     "num": 520,
+     "gi": 44
+    },
+    {
+     "n": "Adesso电视台",
+     "u": [
+      "https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/KgetM8j.png",
+     "num": 521,
+     "gi": 44
+    },
+    {
+     "n": "AgroCanal",
+     "u": [
+      "http://186.219.52.187/agro_canal/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/5XyopHf.png",
+     "num": 522,
+     "gi": 44
+    },
+    {
+     "n": "Amazon Sat",
+     "u": [
+      "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/7rjCS5i.png",
+     "num": 523,
+     "gi": 44
+    },
+    {
+     "n": "Angel TV Portuguese",
+     "u": [
+      "https://janya-digimix.akamaized.net/vglive-sk-382409/portuese/ngrp:angelportuguese_all/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/qKLEGU7.png",
+     "num": 524,
+     "gi": 44
+    },
+    {
+     "n": "Araruna电视台",
+     "u": [
+      "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/jl39ula.png",
+     "num": 525,
+     "gi": 44
+    },
+    {
+     "n": "Aratu On",
+     "u": [
+      "https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/Ht4jCab.png",
+     "num": 526,
+     "gi": 44
+    },
+    {
+     "n": "BemMais电视台",
+     "u": [
+      "https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://bemmaistv.com.br/wp-content/uploads/2025/08/0LASAmOtt4-150x150.jpg",
+     "num": 527,
+     "gi": 44
+    }
+   ]
+  },
+  {
+   "id": "i_mx",
+   "name": "墨西哥",
+   "channels": [
+    {
+     "n": "8NTV",
+     "u": [
+      "https://60417ddeaf0d9.streamlock.net/ntv/videontv/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/7ecgGIG.png",
+     "num": 528,
+     "gi": 45
+    },
+    {
+     "n": "ADN 40",
+     "u": [
+      "https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/Og17U9N.png",
+     "num": 529,
+     "gi": 45
+    },
+    {
+     "n": "AMX Noticias",
+     "u": [
+      "https://5e50264bd6766.streamlock.net/mexiquense2/videomexiquense2/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/snIU1UA.jpg",
+     "num": 530,
+     "gi": 45
+    },
+    {
+     "n": "Acustik电视台",
+     "u": [
+      "https://s5.mexside.net:1936/clientetv/clientetv/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/dhiNIng.png",
+     "num": 531,
+     "gi": 45
+    },
+    {
+     "n": "Alcance TV",
+     "u": [
+      "https://5bf8041cb3fed.streamlock.net/AlcanceTV/AlcanceTV/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/5nYjRlb.png",
+     "num": 532,
+     "gi": 45
+    },
+    {
+     "n": "Azteca Internacional",
+     "u": [
+      "https://azt-mun.otteravision.com/azt/mun/mun.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Azteca_Internacional_logo_2023.png",
+     "num": 533,
+     "gi": 45
+    },
+    {
+     "n": "Azteca Uno +1",
+     "u": [
+      "https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/rRxgBtI.png",
+     "num": 534,
+     "gi": 45
+    },
+    {
+     "n": "B15 Fresnillo",
+     "u": [
+      "https://s5.mexside.net:1936/lsac/lsac/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/kaUhEQy.png",
+     "num": 535,
+     "gi": 45
+    },
+    {
+     "n": "B15 Zacatecas",
+     "u": [
+      "https://s5.mexside.net:1936/envio2/envio2/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/kaUhEQy.png",
+     "num": 536,
+     "gi": 45
+    },
+    {
+     "n": "CB TV Michoacan",
+     "u": [
+      "https://5ca3e84a76d30.streamlock.net/cbtv/videoc3b3t3v3/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/oFeCIeD.png",
+     "num": 537,
+     "gi": 45
+    },
+    {
+     "n": "Canal 10 Durango",
+     "u": [
+      "https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/H34quHQ.png",
+     "num": 538,
+     "gi": 45
+    }
+   ]
+  },
+  {
+   "id": "i_tr",
+   "name": "土耳其",
+   "channels": [
+    {
+     "n": "24电视台",
+     "u": [
+      "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/8FO41es.png",
+     "num": 539,
+     "gi": 46
+    },
+    {
+     "n": "4U电视台",
+     "u": [
+      "https://hls.4utv.live/hls/stream.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/PexhKwp.png",
+     "num": 540,
+     "gi": 46
+    },
+    {
+     "n": "AS TV",
+     "u": [
+      "https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_13.png",
+     "num": 541,
+     "gi": 46
+    },
+    {
+     "n": "Agro TV",
+     "u": [
+      "https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/ls9NLa4.png",
+     "num": 542,
+     "gi": 46
+    },
+    {
+     "n": "Aksu电视台",
+     "u": [
+      "https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/mgDCKiy.png",
+     "num": 543,
+     "gi": 46
+    },
+    {
+     "n": "Al-Zahra TV Turkic",
+     "u": [
+      "https://live.al-zahratv.com/live/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/QEHKGnG.png",
+     "num": 544,
+     "gi": 46
+    },
+    {
+     "n": "Almahriah电视台",
+     "u": [
+      "https://starmenajo.com/hls/almahriah/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/GgEeTNr.png",
+     "num": 545,
+     "gi": 46
+    },
+    {
+     "n": "Altas电视台",
+     "u": [
+      "https://edge.taksimbilisim.com/altastv/bant1/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/XaJ7fp6.png",
+     "num": 546,
+     "gi": 46
+    },
+    {
+     "n": "AnadoluNet电视台",
+     "u": [
+      "https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.anadolunettv.com/d/r/logo.png",
+     "num": 547,
+     "gi": 46
+    },
+    {
+     "n": "BRTV",
+     "u": [
+      "https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/U3qlEAp.png",
+     "num": 548,
+     "gi": 46
+    },
+    {
+     "n": "BabyTV Turkiye",
+     "u": [
+      "http://edge02.cdn.omxx.net/live/tr/tr/unit/baby_tv/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/4BDJ5FT.png",
+     "num": 549,
+     "gi": 46
+    },
+    {
+     "n": "Benguturk电视台",
+     "u": [
+      "https://tv.ensonhaber.com/benguturk/benguturk.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/p3ON1oX.png",
+     "num": 550,
+     "gi": 46
+    },
+    {
+     "n": "Beyaz电视台",
+     "u": [
+      "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/uykIdML.png",
+     "num": 551,
+     "gi": 46
+    },
+    {
+     "n": "Bi Kanal",
+     "u": [
+      "https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.bikanal.com/frontend/img/logo.webp",
+     "num": 552,
+     "gi": 46
+    },
+    {
+     "n": "Bloomberg HT",
+     "u": [
+      "https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8?app=web"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/bmkXfIE.png",
+     "num": 553,
+     "gi": 46
+    },
+    {
+     "n": "BricveSatranc电视台",
+     "u": [
+      "http://139.162.182.79/live/test/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/TXDV1ty.png",
+     "num": 554,
+     "gi": 46
+    },
+    {
+     "n": "CNBC-e",
+     "u": [
+      "https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://s.cnbce.com/dist/images/logo-nav.png",
+     "num": 555,
+     "gi": 46
+    }
+   ]
+  },
+  {
+   "id": "i_ae",
+   "name": "阿联酋",
+   "channels": [
+    {
+     "n": "Ajman电视台",
+     "u": [
+      "https://cdn1.logichost.in/ajmantv/live/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/hVNIwgE.png",
+     "num": 556,
+     "gi": 47
+    },
+    {
+     "n": "Al Safwa",
+     "u": [
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/bMk4O5E.png",
+     "num": 557,
+     "gi": 47
+    },
+    {
+     "n": "Al Yawm",
+     "u": [
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/alyawm/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/0HYTK6w.png",
+     "num": 558,
+     "gi": 47
+    },
+    {
+     "n": "AlShallal电视台",
+     "u": [
+      "https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/otAHLRo.png",
+     "num": 559,
+     "gi": 47
+    },
+    {
+     "n": "AlWousta电视台",
+     "u": [
+      "https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/zgMqQPQ.png",
+     "num": 560,
+     "gi": 47
+    },
+    {
+     "n": "AlYaum电视台",
+     "u": [
+      "https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/rBixF3P.png",
+     "num": 561,
+     "gi": 47
+    },
+    {
+     "n": "CNBC Arabiya",
+     "u": [
+      "https://cnbc-live.akamaized.net/cnbc/master.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/CNBC_Arabia_2025.svg/960px-CNBC_Arabia_2025.svg.png",
+     "num": 562,
+     "gi": 47
+    },
+    {
+     "n": "CNN News 18",
+     "u": [
+      "https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://dtil.tmsimg.com/assets/s142747_ld_h15_aa.png?lock=720x540",
+     "num": 563,
+     "gi": 47
+    },
+    {
+     "n": "Cinema 1",
+     "u": [
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_1/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/qvfmqE1.png",
+     "num": 564,
+     "gi": 47
+    },
+    {
+     "n": "Cinema 2",
+     "u": [
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/cinema_2/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/rOvgTZf.png",
+     "num": 565,
+     "gi": 47
+    },
+    {
+     "n": "Fann",
+     "u": [
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/bQWhS0W.png",
+     "num": 566,
+     "gi": 47
+    },
+    {
+     "n": "Fatafeat",
+     "u": [
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/jCsUXTk.png",
+     "num": 567,
+     "gi": 47
+    },
+    {
+     "n": "MBC Persia",
+     "u": [
+      "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc497608f066d825bfb4/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/4FXiyjn.png",
+     "num": 568,
+     "gi": 47
+    },
+    {
+     "n": "MBC+ Etisalat",
+     "u": [
+      "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_elife/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://static.wikia.nocookie.net/logopedia/images/6/62/Mbcpetis.png/revision/latest/scale-to-width-down/250?cb=20261111200648",
+     "num": 569,
+     "gi": 47
+    },
+    {
+     "n": "MBC+ Power",
+     "u": [
+      "http://edge02.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/SWa6PX4.png",
+     "num": 570,
+     "gi": 47
+    },
+    {
+     "n": "NTV UAE HD",
+     "u": [
+      "https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://play-lh.googleusercontent.com/YwH6c1AqIM7LFOIBx0taFOmdHeoyIhLChk8PZCEHMtdm06-fK4fmpmsTl9tMjDRHSvOtz6gFKQygccgXQgAVSTE",
+     "num": 571,
+     "gi": 47
+    },
+    {
+     "n": "Nour电视台",
+     "u": [
+      "https://cdn.bestream.io:19360/elfaro4/elfaro4.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://upload.wikimedia.org/wikipedia/en/8/8c/Nourtv_logo.jpg",
+     "num": 572,
+     "gi": 47
+    },
+    {
+     "n": "OSN Family",
+     "u": [
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/UHKrdBL.png",
+     "num": 573,
+     "gi": 47
+    },
+    {
+     "n": "OSN Mezze",
+     "u": [
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/BGypWYj.png",
+     "num": 574,
+     "gi": 47
+    },
+    {
+     "n": "OSN Movies Action",
+     "u": [
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/uOzyKup.png",
+     "num": 575,
+     "gi": 47
+    },
+    {
+     "n": "OSN Movies Hollywood",
+     "u": [
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/ygywH3O.png",
+     "num": 576,
+     "gi": 47
+    },
+    {
+     "n": "OSN Series Prime",
+     "u": [
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/5UO3QHi.png",
+     "num": 577,
+     "gi": 47
+    },
+    {
+     "n": "OSN Showcase",
+     "u": [
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/o43yDem.png",
+     "num": 578,
+     "gi": 47
+    },
+    {
+     "n": "OSN Showcase Classics",
+     "u": [
+      "http://edge02.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://www.ooredoo.qa/web/wp-content/uploads/2025/01/OSNtv-Showcase-classic-494-wob.png",
+     "num": 579,
+     "gi": 47
+    }
+   ]
+  },
+  {
+   "id": "i_sa",
+   "name": "沙特阿拉伯",
+   "channels": [
+    {
+     "n": "3.16 Channel",
+     "u": [
+      "https://316hls.wns.live/hls/stream.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/3.16%20Channel.jpeg",
+     "num": 580,
+     "gi": 48
+    },
+    {
+     "n": "Aflam",
+     "u": [
+      "https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/cTLj7Yt.png",
+     "num": 581,
+     "gi": 48
+    },
+    {
+     "n": "Al Alam Al Yawm",
+     "u": [
+      "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/chunklist_b928000.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/aAGjAoW.png",
+     "num": 582,
+     "gi": 48
+    },
+    {
+     "n": "Al Arabiya English",
+     "u": [
+      "https://live.alarabiya.net/alarabiapublish/english/playlist_dvr.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://shahid.mbc.net/mediaObject/7cfc0baf-1201-477f-b722-d3099fafe17f?height=230&width=512&croppingPoint=&version=1&type=png",
+     "num": 583,
+     "gi": 48
+    },
+    {
+     "n": "Al Hadath",
+     "u": [
+      "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/De4SEWE.png",
+     "num": 584,
+     "gi": 48
+    },
+    {
+     "n": "Al Riyadh Radio",
+     "u": [
+      "https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://aloula.faulio.com/storage/mediagallery/37/1a/fullhd_399eddcc4305f34f41c7fab24c3518fab5d55d97.png",
+     "num": 585,
+     "gi": 48
+    },
+    {
+     "n": "Al Saudiya Alaan",
+     "u": [
+      "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8bc4fcc7d17f/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/sEOjApe.png",
+     "num": 586,
+     "gi": 48
+    },
+    {
+     "n": "Asharq Discovery",
+     "u": [
+      "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/Czxi7yk.png",
+     "num": 587,
+     "gi": 48
+    },
+    {
+     "n": "Asharq Radio",
+     "u": [
+      "https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/M6K8cD3.jpeg",
+     "num": 588,
+     "gi": 48
+    },
+    {
+     "n": "Atfal&Mawaheb电视台",
+     "u": [
+      "https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/Y2BqP9m.png",
+     "num": 589,
+     "gi": 48
+    },
+    {
+     "n": "Bab Al Hara",
+     "u": [
+      "https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/QtlnZbq.png",
+     "num": 590,
+     "gi": 48
+    },
+    {
+     "n": "Big Time Plus",
+     "u": [
+      "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://shahid.mbc.net/mediaObject/4e042cb6-500b-4e4c-a8ca-21a5a7a7a71b",
+     "num": 591,
+     "gi": 48
+    },
+    {
+     "n": "DrPal电视台",
+     "u": [
+      "https://stream.cisk.tech/drpal/index.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Dr%20Pal%20TV.jpeg",
+     "num": 592,
+     "gi": 48
+    },
+    {
+     "n": "Fairuz",
+     "u": [
+      "https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://shahid.mbc.net/mediaObject/f809d51c-e83d-43c9-8236-78731c2216ad?type=png",
+     "num": 593,
+     "gi": 48
+    },
+    {
+     "n": "Iqraa Africa & Europe",
+     "u": [
+      "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/nUlZvSe.png",
+     "num": 594,
+     "gi": 48
+    },
+    {
+     "n": "Iqraa Arabic",
+     "u": [
+      "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/HPVsIa4.png",
+     "num": 595,
+     "gi": 48
+    },
+    {
+     "n": "Iqraa Quran",
+     "u": [
+      "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://i.imgur.com/HPVsIa4.png",
+     "num": 596,
+     "gi": 48
+    },
+    {
+     "n": "Jeddah Radio",
+     "u": [
+      "https://live.kwikmotion.com/sbrksajeddahradiolive/srpksajeddahradio/chunks.m3u8"
+     ],
+     "ty": [
+      "h"
+     ],
+     "logo": "https://aloula.faulio.com/storage/mediagallery/bd/f5/fullhd_527bf54a5adb56ac17f572ac2cd0801304db3baf.png",
+     "num": 597,
+     "gi": 48
+    }
+   ]
+  }
+ ]
+}

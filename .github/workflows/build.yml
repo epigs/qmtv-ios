@@ -1,0 +1,58 @@
+name: build-unsigned-ipa
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-14
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 安装 xcodegen
+        run: brew install xcodegen
+
+      - name: 生成 Xcode 工程
+        run: xcodegen generate
+
+      - name: 编译（不签名）
+        run: |
+          xcodebuild \
+            -project QuanMinTV.xcodeproj \
+            -scheme QuanMinTV \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build
+
+      - name: 打包成 ipa
+        run: |
+          APP="build/Build/Products/Release-iphoneos/QuanMinTV.app"
+          ls -la "$APP" || exit 1
+          rm -rf Payload && mkdir -p Payload
+          cp -R "$APP" Payload/
+          zip -qry QuanMinTV-unsigned.ipa Payload
+          ls -lh QuanMinTV-unsigned.ipa
+
+      - name: 另出一份 ad-hoc 签名 ipa（TrollStore 可直接安装）
+        run: |
+          codesign --force --deep --sign - Payload/QuanMinTV.app
+          codesign -dv Payload/QuanMinTV.app 2>&1 | head -12
+          rm -f QuanMinTV-trollstore.ipa
+          zip -qry QuanMinTV-trollstore.ipa Payload
+          ls -lh QuanMinTV-trollstore.ipa
+
+      - name: 上传产物
+        uses: actions/upload-artifact@v4
+        with:
+          name: QuanMinTV-ipa
+          path: |
+            QuanMinTV-unsigned.ipa
+            QuanMinTV-trollstore.ipa
+          retention-days: 30
